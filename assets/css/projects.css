@@ -1,0 +1,15 @@
+.projects-page { max-width: 1180px; margin: auto; padding: 40px 20px 70px; }
+.projects-page h1 { font-family: Georgia, serif; font-size: clamp(3rem, 7vw, 6rem); margin-bottom: 12px; }
+.projects-intro { color: var(--muted); font-size: 1.1rem; margin-bottom: 42px; }
+.github-profile { margin: -24px 0 42px; }
+.github-profile a { color: var(--primary); font-weight: 800; text-underline-offset: 3px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.project-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; min-height: 220px; }
+.project-number { color: var(--primary); font-weight: 800; font-size: .8rem; letter-spacing: .12em; margin: 0 0 18px; }
+.project-card h2 { font-family: Georgia, serif; font-size: 1.6rem; margin-bottom: 10px; }
+.project-card > p:not(.project-number) { color: var(--muted); line-height: 1.6; margin: 0 0 20px; }
+.project-card a { color: var(--primary); font-weight: 800; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.project-card > a, .project-links { margin-top: auto; }
+.project-links { display: flex; flex-wrap: wrap; gap: 18px; }
+.projects-note { color: var(--muted); font-size: .9rem; margin-top: 28px; }
+@media (max-width: 700px) { .project-grid { grid-template-columns: 1fr; } }

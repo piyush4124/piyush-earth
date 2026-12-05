@@ -1,0 +1,342 @@
+export const categories = [
+  "All",
+  "Earth & Nature",
+  "Animals & Life",
+  "Humans & Society",
+  "Science & Space",
+  "Mathematics & Curiosity",
+  "Simulations"
+];
+
+export const experiments = [
+  {
+    id: "earth-perspective",
+    title: "Earth in Perspective",
+    slug: "earth-in-perspective",
+    category: "Earth & Nature",
+    description: "Zoom from a human standing on solid ground out to a 93-billion-light-year cosmos — and learn why the universe is wider than its age.",
+    time: "5 min",
+    difficulty: "Easy",
+    glyph: "◎",
+    color: "#dce8df"
+  },
+  {
+    id: "history-everything",
+    title: "The History of Everything",
+    slug: "history-of-everything",
+    category: "Earth & Nature",
+    description: "Compress 13.8 billion years into a single calendar year — where modern humans arrive in the final 12 minutes of New Year's Eve.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "◷",
+    color: "#eee3ce"
+  },
+  {
+    id: "one-second-earth",
+    title: "One Second on Earth",
+    slug: "one-second-on-earth",
+    category: "Earth & Nature",
+    description: "Watch how 4.2 births, 1,300 tonnes of CO2, and 3,400 lightning flashes add up across seconds, days, and years.",
+    time: "4 min",
+    difficulty: "Easy",
+    glyph: "1",
+    color: "#dde8ea"
+  },
+  {
+    id: "earth-changed",
+    title: "What If Earth Changed?",
+    slug: "what-if-earth-changed",
+    category: "Earth & Nature",
+    description: "Test climate feedbacks, ice-albedo tipping loops, ocean circulation, and why ice on land vs sea ice behaves completely differently.",
+    time: "6 min",
+    difficulty: "Medium",
+    glyph: "≈",
+    color: "#dde7d3"
+  },
+  {
+    id: "how-rare",
+    title: "How Rare Are You?",
+    slug: "how-rare-are-you",
+    category: "Humans & Society",
+    description: "Combine traits, uncover why naive probability multiplication lies, and see how 8.2 billion people make the improbable inevitable.",
+    time: "5 min",
+    difficulty: "Easy",
+    glyph: "✦",
+    color: "#eadfd2"
+  },
+  {
+    id: "animal-kingdom",
+    title: "Animal Kingdom Explorer",
+    slug: "animal-kingdom",
+    category: "Animals & Life",
+    description: "Compare real species across size, metabolism, senses, and evolutionary trade-offs — from 150-tonne whales to 2-gram shrews.",
+    time: "8 min",
+    difficulty: "Easy",
+    glyph: "A",
+    color: "#dfebd9"
+  },
+  {
+    id: "human-sized",
+    title: "If All Animals Were Human-Sized",
+    slug: "human-sized-animals",
+    category: "Animals & Life",
+    description: "Discover the square-cube law: why a human-sized ant would collapse under its own exoskeleton and a mouse-sized whale would freeze.",
+    time: "6 min",
+    difficulty: "Medium",
+    glyph: "↕",
+    color: "#eadccf"
+  },
+  {
+    id: "survival-simulator",
+    title: "The Survival Simulator",
+    slug: "survival-simulator",
+    category: "Simulations",
+    description: "Simulate Lotka-Volterra predator-prey waves, carrying capacity, and trophic cascades across changing biomes.",
+    time: "10 min",
+    difficulty: "Advanced",
+    glyph: "△",
+    color: "#dbe3cf"
+  },
+  {
+    id: "endangered-species",
+    title: "Who Needs Our Help?",
+    slug: "endangered-species",
+    category: "Animals & Life",
+    description: "Explore real IUCN data, genetic bottlenecks, and conservation victories like the Iberian lynx and mountain gorilla.",
+    time: "7 min",
+    difficulty: "Medium",
+    glyph: "♡",
+    color: "#ead9d5"
+  },
+  {
+    id: "value-life",
+    title: "The Value of a Life",
+    slug: "value-of-a-life",
+    category: "Animals & Life",
+    description: "Examine global mammalian biomass (60% livestock, 36% humans, 4% wild) and evidence-led ways to reduce harm.",
+    time: "7 min",
+    difficulty: "Medium",
+    glyph: "Y",
+    color: "#e5decf"
+  },
+  {
+    id: "life-weeks",
+    title: "Your Life in Weeks",
+    slug: "life-in-weeks",
+    category: "Humans & Society",
+    description: "See a human lifetime as roughly 4,000+ weeks, compare historical life expectancy jumps, and explore how sleep and stages shape it.",
+    time: "5 min",
+    difficulty: "Easy",
+    glyph: "▦",
+    color: "#dde8e5"
+  },
+  {
+    id: "everyone-lived",
+    title: "If Everyone Lived Like You",
+    slug: "everyone-lived-like-you",
+    category: "Humans & Society",
+    description: "Scale daily diet, energy, and travel across 8.2 billion people — and separate personal choices from grid and infrastructure systems.",
+    time: "7 min",
+    difficulty: "Medium",
+    glyph: "●",
+    color: "#e4e4d2"
+  },
+  {
+    id: "made-of",
+    title: "You Are Made of...",
+    slug: "you-are-made-of",
+    category: "Humans & Society",
+    description: "Journey from 7 octillion star-forged atoms to 30 trillion human cells — and overturn the famous 10:1 bacteria myth.",
+    time: "6 min",
+    difficulty: "Easy",
+    glyph: "∴",
+    color: "#e8ddd7"
+  },
+  {
+    id: "where-time",
+    title: "Where Does Your Time Go?",
+    slug: "where-time-goes",
+    category: "Humans & Society",
+    description: "Budget a 24-hour day, uncover hidden opportunity costs, and see what 20 minutes a day compounds to over a lifetime.",
+    time: "5 min",
+    difficulty: "Easy",
+    glyph: "24",
+    color: "#dce5e9"
+  },
+  {
+    id: "birth-location",
+    title: "How Lucky Were You to Be Born Where?",
+    slug: "birth-location",
+    category: "Humans & Society",
+    description: "Compare real UNDP and World Bank indicators across nations while exploring why averages never tell the whole human story.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "⌖",
+    color: "#e7dfc8"
+  },
+  {
+    id: "scale-everything",
+    title: "The Scale of Everything",
+    slug: "scale-of-everything",
+    category: "Science & Space",
+    description: "Compare any two objects across 36+ orders of magnitude — from quarks and viruses to planets and galactic superclusters.",
+    time: "6 min",
+    difficulty: "Easy",
+    glyph: "⌕",
+    color: "#d9e3e8"
+  },
+  {
+    id: "how-much",
+    title: "How Much Is That?",
+    slug: "how-much-is-that",
+    category: "Mathematics & Curiosity",
+    description: "Why your brain treats a million and a billion as similar — until you translate them into 11.6 days versus 31.7 years.",
+    time: "5 min",
+    difficulty: "Easy",
+    glyph: "10³",
+    color: "#e8dfca"
+  },
+  {
+    id: "guess-number",
+    title: "Guess the Number",
+    slug: "guess-the-number",
+    category: "Mathematics & Curiosity",
+    description: "Test your scientific intuition across biology, space, and Earth — and discover why the real numbers surprise almost everyone.",
+    time: "6 min",
+    difficulty: "Medium",
+    glyph: "?",
+    color: "#dddfe8"
+  },
+  {
+    id: "what-if",
+    title: "What Would Happen If...",
+    slug: "what-if",
+    category: "Science & Space",
+    description: "Separate real orbital physics from science fiction across six cosmic and planetary thought experiments.",
+    time: "7 min",
+    difficulty: "Medium",
+    glyph: "?",
+    color: "#e5decf"
+  },
+  {
+    id: "infinite-playground",
+    title: "Infinite Playground",
+    slug: "infinite-playground",
+    category: "Mathematics & Curiosity",
+    description: "Zoom into the Mandelbrot boundary, run real Conway's Game of Life rules, and watch simple math generate living complexity.",
+    time: "10 min",
+    difficulty: "Advanced",
+    glyph: "∞",
+    color: "#dfe1eb"
+  },
+  {
+    id: "last-human",
+    title: "The Last Human",
+    slug: "the-last-human",
+    category: "Earth & Nature",
+    description: "Step from hour one to 100,000 years on an unpeopled Earth — from failing power grids to concrete turning back into limestone.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "X",
+    color: "#ddd6c7"
+  },
+  {
+    id: "build-ecosystem",
+    title: "Build Your Own Ecosystem",
+    slug: "build-your-own-ecosystem",
+    category: "Simulations",
+    description: "Assemble producers, herbivores, predators, and decomposers — and discover why the 10% energy rule limits food chains.",
+    time: "9 min",
+    difficulty: "Advanced",
+    glyph: "⌁",
+    color: "#dce7d6"
+  },
+  {
+    id: "animal-olympics",
+    title: "The Animal Olympics",
+    slug: "animal-olympics",
+    category: "Animals & Life",
+    description: "Predict winners before the reveal — and learn why humans beat horses in heat endurance while dung beetles crush weight ratios.",
+    time: "7 min",
+    difficulty: "Easy",
+    glyph: "◉",
+    color: "#eadfb8"
+  },
+  {
+    id: "day-without-humans",
+    title: "A Day Without Humans",
+    slug: "a-day-without-humans",
+    category: "Earth & Nature",
+    description: "Trace how cities, pets, subways, and urban wildlife respond hour by hour when human maintenance suddenly pauses.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "–",
+    color: "#dce1d5"
+  },
+  {
+    id: "counter-life",
+    title: "The Counter of Life",
+    slug: "counter-of-life",
+    category: "Earth & Nature",
+    description: "Explore why global population is slowing toward a mid-century peak even as billions live through demographic transition.",
+    time: "5 min",
+    difficulty: "Easy",
+    glyph: "+",
+    color: "#dde7eb"
+  },
+  {
+    id: "carbon-budget",
+    title: "Your Carbon Budget",
+    slug: "your-carbon-budget",
+    category: "Humans & Society",
+    description: "Compare personal choices against the remaining global 1.5°C and 2°C carbon budgets — and find the highest-leverage shifts.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "CO₂",
+    color: "#dae5de"
+  },
+  {
+    id: "probability-machine",
+    title: "The Probability Machine",
+    slug: "probability-machine",
+    category: "Mathematics & Curiosity",
+    description: "Run thousands of Monty Hall, Birthday Paradox, and coin simulations live to see why human intuition misfires on randomness.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "½",
+    color: "#e2dde9"
+  },
+  {
+    id: "evolution-playground",
+    title: "Evolution Playground",
+    slug: "evolution-playground",
+    category: "Simulations",
+    description: "Adjust predation, scarcity, and mutation across generations to watch natural selection and genetic drift reshape a population.",
+    time: "10 min",
+    difficulty: "Advanced",
+    glyph: "S",
+    color: "#dde7d4"
+  },
+  {
+    id: "could-survive",
+    title: "Could You Survive?",
+    slug: "could-you-survive",
+    category: "Simulations",
+    description: "Manage hydration, core temperature, and calories across six extreme biomes shaped by real human physiology.",
+    time: "10 min",
+    difficulty: "Advanced",
+    glyph: "!",
+    color: "#e7d5c7"
+  },
+  {
+    id: "earth-mysteries",
+    title: "Earth's Biggest Mysteries",
+    slug: "earths-biggest-mysteries",
+    category: "Science & Space",
+    description: "Separate what science has proven from active hypotheses across dark matter, consciousness, deep oceans, and the origin of life.",
+    time: "8 min",
+    difficulty: "Medium",
+    glyph: "?",
+    color: "#dce1e6"
+  }
+];

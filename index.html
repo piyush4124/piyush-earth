@@ -1,0 +1,95 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e8">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Explore Earth, life, animals, science, and everything in between.">
+  <title>piyush.earth - A curious place for curious minds</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/global.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/home.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="piyush.earth home">
+      <img class="brand-symbol" src="./assets/logo/emblem.svg" alt="" width="44" height="44"><span class="brand-wordmark">piyush<span>.earth</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Open navigation">Menu</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="./">Home</a>
+      <a href="#experiments">Explore</a>
+      <a href="#categories">Categories</a>
+      <a href="./profile/">Achievements</a>
+      <a href="./projects/">Projects</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="search-open" aria-label="Search experiments">Search</button>
+      <button class="icon-button theme-control" id="theme-toggle" aria-label="Choose appearance" aria-expanded="false" title="Choose appearance">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">An interactive museum of curiosity</p>
+        <h1>A curious place for curious minds.</h1>
+        <p class="hero-description">Explore Earth, life, animals, science, and everything in between.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" id="surprise-me">Surprise Me</button>
+          <a class="button button-secondary" href="#experiments">Explore all 30</a>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+      <aside class="daily-card" id="daily-card" aria-live="polite"></aside>
+    </section>
+
+    <section class="discovery" id="categories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Discover something new</p>
+          <h2>Experiments</h2>
+        </div>
+        <div class="sort-control">
+          <label for="experiment-sort">Sort</label>
+          <select id="experiment-sort">
+            <option value="registry">Curated order</option>
+            <option value="name">Name</option>
+            <option value="completion">Completion</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-row" id="category-filters"></div>
+      <div class="filter-row status-row" id="status-filters">
+        <button class="filter-chip active" data-status="all">All progress</button>
+        <button class="filter-chip" data-status="completed">Completed</button>
+        <button class="filter-chip" data-status="uncompleted">Uncompleted</button>
+      </div>
+      <div class="experiment-grid" id="experiments" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <dialog class="search-dialog" id="search-dialog">
+    <form method="dialog">
+      <div class="dialog-heading">
+        <label for="global-search">Search experiments</label>
+        <button value="close" class="icon-button" aria-label="Close search">Close</button>
+      </div>
+      <input id="global-search" type="search" autocomplete="off" placeholder="Try &ldquo;animals&rdquo;, &ldquo;Earth&rdquo;, or &ldquo;probability&rdquo;">
+      <div id="search-results" class="search-results"></div>
+    </form>
+  </dialog>
+
+  <footer>
+    <strong>piyush.earth</strong>
+    <p>Made with curiosity and respect for life.</p>
+    <p><a href="https://github.com/piyush4124" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></p>
+    <p><a href="./credits/">Image credits</a></p>
+  </footer>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

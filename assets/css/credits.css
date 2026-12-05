@@ -1,0 +1,8 @@
+.credits-page { max-width: 1180px; margin: auto; padding: 40px 20px 70px; }
+.credits-page h1 { font-family: Georgia, serif; font-size: clamp(3rem,7vw,6rem); }
+.credit-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.credit-item { border-top: 1px solid var(--line); padding: 16px 0; }
+.credit-item strong { display: block; }
+.credit-item p { color: var(--muted); }
+.credit-item a { color: var(--primary); }
+@media (max-width:700px){.credit-grid{grid-template-columns:1fr}}

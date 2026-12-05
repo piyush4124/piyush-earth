@@ -1,0 +1,17 @@
+{
+  "name": "piyush.earth",
+  "short_name": "piyush.earth",
+  "description": "A curious place for curious minds.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#356b4a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

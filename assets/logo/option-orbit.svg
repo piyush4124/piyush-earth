@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" role="img" aria-labelledby="title">
+  <title id="title">piyush.earth — orbital globe logo option</title>
+  <g fill="none" stroke="#356b4a" stroke-linecap="round">
+    <circle cx="40" cy="38" r="20" stroke-width="3"/>
+    <path d="M22 38h36M40 18c-9 10-9 30 0 40M40 18c9 10 9 30 0 40" stroke-width="1.8"/>
+    <ellipse cx="40" cy="38" rx="29" ry="10" stroke-width="2.4" transform="rotate(-28 40 38)"/>
+  </g>
+  <circle cx="63" cy="23" r="3.5" fill="#e79e45"/>
+  <text x="84" y="49" fill="#20251f" font-family="Georgia,serif" font-size="32" letter-spacing="-1.2">piyush<tspan fill="#687064">.earth</tspan></text>
+</svg>

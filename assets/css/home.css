@@ -1,0 +1,32 @@
+.hero {
+  max-width: 1180px; min-height: 560px; margin: 18px auto 40px; padding: 45px 20px;
+  display: grid; grid-template-columns: 1.25fr .75fr; gap: 35px; align-items: center;
+}
+.hero-copy h1 { max-width: 700px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(3.6rem, 8vw, 7.2rem); letter-spacing: -.055em; }
+.hero-description { font-size: clamp(1.05rem, 2vw, 1.35rem); color: var(--muted); max-width: 580px; }
+.hero-actions { display: flex; gap: 10px; margin: 28px 0; }
+.hero-stats { display: flex; gap: 24px; flex-wrap: wrap; color: var(--muted); }
+.hero-stats strong { display: block; color: var(--ink); font-size: 1.25rem; }
+.level-progress { flex: 1 1 100%; max-width: 430px; display: grid; gap: 7px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.level-progress > div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.level-progress > div strong { font-size: .95rem; }
+.level-progress > div span, .level-progress a { color: var(--muted); font-size: .85rem; }
+.level-progress progress { width: 100%; height: 10px; accent-color: var(--primary); }
+.level-progress a { color: var(--primary); font-weight: 700; }
+.reward-hint { color: var(--muted); font-size: .88rem; }
+.discovery { max-width: 1180px; margin: auto; padding: 40px 20px 20px; }
+.experiment-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+.sort-control { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+.sort-control select { min-height: 42px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); padding: 6px 30px 6px 10px; }
+.status-row { margin-top: 8px; }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .experiment-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .hero { padding-top: 20px; }
+  .hero-copy h1 { font-size: 3.35rem; }
+  .hero-actions { flex-direction: column; }
+  .experiment-grid { grid-template-columns: 1fr; }
+  .section-heading { flex-direction: column; }
+}

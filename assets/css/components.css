@@ -1,0 +1,132 @@
+.progress-track { height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--primary); border-radius: inherit; transition: width .25s ease; }
+
+.experiment-card {
+  position: relative;
+  min-height: 290px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.experiment-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--primary); }
+
+.card-art {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  background: var(--card, var(--surface-2));
+  overflow: hidden;
+}
+.card-photo, .hero-photo, .daily-photo, .environment-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.card-photo { aspect-ratio: 16 / 9; object-fit: cover; transition: transform .35s ease; }
+.experiment-card:hover .card-photo { transform: scale(1.03); }
+.hero-photo { filter: saturate(.88) contrast(.98); }
+
+.card-body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+.card-category { color: var(--primary); font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+.card-body h3 { margin: 7px 0 6px; font-size: 1.2rem; font-family: Georgia, "Times New Roman", serif; }
+.card-body p { color: var(--muted); margin: 0 0 14px; font-size: .92rem; line-height: 1.48; }
+.card-meta { margin-top: auto; display: flex; justify-content: space-between; color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line); padding-top: 10px; }
+
+.completion-badge {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  z-index: 2;
+  background: var(--surface);
+  color: var(--primary);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: .74rem;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.daily-card {
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 28px;
+  padding: 24px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: var(--shadow);
+}
+.daily-card .eyebrow { color: var(--accent); }
+.daily-card .daily-art {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  overflow: hidden;
+  border-radius: 14px;
+  margin: 10px 0 14px;
+}
+.daily-card h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; max-width: 420px; margin-bottom: 8px; }
+.daily-card p { color: inherit; opacity: .78; margin: 0 0 8px; }
+.daily-card .button { background: var(--bg); color: var(--ink); width: 100%; margin-top: 8px; }
+
+.xp-pill { display: inline-flex; gap: 8px; align-items: center; }
+.header-actions { position: relative; }
+.theme-control { display: inline-flex; align-items: center; gap: 7px; }
+.theme-control svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.theme-popover {
+  position: absolute;
+  right: 0;
+  top: 48px;
+  z-index: 30;
+  width: 210px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 8px;
+}
+.theme-popover p { margin: 5px 8px 7px; color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+.theme-option { width: 100%; min-height: 42px; border: 0; border-radius: 9px; background: transparent; color: var(--ink); display: flex; align-items: center; justify-content: space-between; padding: 8px 9px; cursor: pointer; }
+.theme-option:hover { background: var(--surface-2); }
+.theme-check { color: var(--primary); font-size: .72rem; font-weight: 800; }
+
+.experiment-cover {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  max-height: 360px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  overflow: hidden;
+  margin: 0 0 18px;
+  background: var(--surface-2);
+  position: relative;
+}
+.experiment-cover img { width: 100%; height: 100%; object-fit: cover; }
+.cover-caption {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  background: rgba(20, 24, 20, .72);
+  color: #f7f5ee;
+  font-size: .72rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  max-width: calc(100% - 24px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.environment-preview { aspect-ratio: 16 / 9; width: 100%; height: auto; }
+.environment-preview img { width: 100%; height: 100%; object-fit: cover; }

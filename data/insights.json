@@ -1,0 +1,2594 @@
+{
+  "earth-perspective": {
+    "insights": [
+      {
+        "tag": "Misconception",
+        "hook": "The universe is 13.8 billion years old, yet the observable universe is ~93 billion light-years wide — not 27.6 billion.",
+        "why": "Space itself has been expanding while ancient light traveled toward us. A photon emitted 13.8 billion years ago started much closer to us, and the region that emitted it has since been carried ~46.5 billion light-years away.",
+        "perspective": "Light from the cosmic microwave background traveled for 13.8 billion years, yet the matter that released it now sits over three times farther away in light-years than the age of the universe.",
+        "matter": "Understanding cosmic expansion explains why astronomers distinguish between 'light travel time' and 'proper distance' when mapping deep space.",
+        "source": "NASA / ESA Planck Collaboration",
+        "sourceUrl": "https://science.nasa.gov/universe/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "Every other planet in the Solar System could line up edge-to-edge in the space between Earth and the Moon.",
+        "why": "Because diagrams in textbooks must shrink distances to fit on a page, our minds imagine the Moon hovering just outside Earth's atmosphere. In reality, the Moon orbits at ~384,400 km — about 30 Earth diameters away.",
+        "perspective": "Adding the diameters of Mercury, Venus, Mars, Jupiter, Saturn, Uranus, and Neptune totals roughly 380,000 km, leaving a few thousand kilometres to spare inside the Earth-Moon gap.",
+        "matter": "This vast emptiness explains why Apollo astronauts needed three days to cross to the Moon and why spaceflight is fundamentally an energy problem, not a mileage problem.",
+        "source": "NASA Planetary Fact Sheet",
+        "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Roughly 1.3 million Earths could fit inside the Sun by volume — yet the Sun is a middleweight star.",
+        "why": "Volume scales with the cube of radius ($r^3$). Because the Sun's diameter (~1.39 million km) is 109 times Earth's (12,742 km), its volume is $109^3$, or ~1.3 million times larger.",
+        "perspective": "Compare that to red hypergiant UY Scuti or Stephenson 2-18, whose radii exceed 1,000 Suns — large enough that if placed at the center of our Solar System, their outer layers would engulf Jupiter's orbit.",
+        "matter": "Stellar size governs nuclear fusion rates and lifespans: the largest stars burn through their hydrogen in a few million years, while small red dwarfs can glow for trillions.",
+        "source": "NASA Solar System Exploration",
+        "sourceUrl": "https://science.nasa.gov/sun/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Sunlight takes 8 minutes and 20 seconds to reach Earth — meaning we always see the Sun slightly in the past.",
+        "why": "Nothing carrying information moves faster than light in a vacuum (299,792,458 m/s). Across 149.6 million km (1 Astronomical Unit), light needs ~499 seconds.",
+        "perspective": "Zoom out further: Voyager 1, humanity's farthest spacecraft (~24 billion km away), takes over 22 hours just to send a single radio 'hello' back to Earth.",
+        "matter": "Because light has a finite speed, telescopes act as time machines: looking 10 billion light-years away literally shows galaxies as they existed 10 billion years ago.",
+        "source": "NASA Deep Space Network",
+        "sourceUrl": "https://science.nasa.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Astronomers measure cosmic distances using a 'distance ladder' — no single ruler works from Earth to deep galaxies.",
+        "why": "Nearby stars are measured geometrically via parallax (how much a star shifts against background stars as Earth orbits the Sun). Farther galaxies require 'standard candles' like Cepheid variables and Type Ia supernovae whose true brightness is known.",
+        "perspective": "If parallax is like holding up your thumb and blinking left-right eyes, Earth's entire 300-million-km orbit is the baseline between the two eyes.",
+        "matter": "Small calibration uncertainties between rungs of this ladder are at the center of today's 'Hubble tension' — a discrepancy in how fast the universe is expanding.",
+        "source": "ESA Gaia & NASA Hubble",
+        "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Gaia"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "The Milky Way and Andromeda galaxies are heading toward each other at ~110 km/s, yet almost no stars will collide.",
+        "why": "Stars are unimaginably far apart compared to their diameters. Even in the dense core of a galaxy, the average distance between neighboring stars is measured in light-years — millions of stellar widths.",
+        "perspective": "If the Sun were a grain of sand in New Delhi, the nearest star Proxima Centauri would be another grain of sand roughly 30 km away.",
+        "matter": "When the galaxies merge in ~4.5 billion years, gravity will reshuffle their orbits into a giant elliptical galaxy while individual planetary systems mostly glide past one another untouched.",
+        "source": "NASA Hubble Space Telescope",
+        "sourceUrl": "https://science.nasa.gov/mission/hubble/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "Earth's entire biosphere — every forest, ocean, whale, and human — lives in a film thinner than the skin of an apple.",
+        "why": "Earth's radius is 6,371 km, yet 99% of the atmosphere's mass sits below 32 km and the deepest ocean trench is 11 km down. Nearly all life occupies a ~20 km shell.",
+        "perspective": "Scaled down to a standard 30-cm classroom globe, Mount Everest would rise less than 0.2 millimetres — smoother than a coat of varnish.",
+        "matter": "Seeing how thin our habitable layer is explains why atmospheric composition changes — like adding parts per million of greenhouse gases — can rapidly shift planetary climate.",
+        "source": "NOAA / NASA Earth Observatory",
+        "sourceUrl": "https://earthobservatory.nasa.gov/"
+      },
+      {
+        "tag": "Frontier",
+        "hook": "The entire universe is almost certainly much larger than the 93-billion-light-year observable sphere.",
+        "why": "We can only observe regions from which light has had time to reach us since the Big Bang. Spatial flatness measurements from the cosmic microwave background show zero detectable curvature across our horizon.",
+        "perspective": "Just as a sailor on the ocean sees a horizon limited by Earth's curvature rather than the edge of the sea, our cosmic horizon limits our view, not reality itself.",
+        "matter": "Depending on inflation models, the full universe could be hundreds of times larger than what we can ever observe — or infinite.",
+        "source": "ESA Planck Mission",
+        "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Planck"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Solar System & Universe",
+        "url": "https://science.nasa.gov/"
+      },
+      {
+        "label": "ESA Space Science",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science"
+      },
+      {
+        "label": "NASA Planetary Fact Sheet",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "scale-of-everything",
+        "why": "Zoom in the opposite direction too: compare a 10⁻¹⁵ m proton with a 10²¹ m galaxy on a unified logarithmic ruler."
+      },
+      {
+        "slug": "history-of-everything",
+        "why": "Vast cosmic space is paired with vast cosmic time — see how 13.8 billion years compress into a single calendar year."
+      },
+      {
+        "slug": "earths-biggest-mysteries",
+        "why": "Explore why ~95% of the universe's energy-mass budget (dark matter and dark energy) remains invisible."
+      }
+    ]
+  },
+  "history-everything": {
+    "insights": [
+      {
+        "tag": "Perspective",
+        "hook": "If Earth's 4.54-billion-year history were a 24-hour clock, anatomically modern humans wouldn't appear until 11:59:54 PM — the last 6 seconds.",
+        "why": "Human minds evolved to grasp decades and centuries, not millions or billions of years. Most of Earth's past was microbial: single-celled organisms ruled alone for over 3 billion years before the first animals appeared.",
+        "perspective": "On that same 24-hour clock, dinosaurs emerge around 10:47 PM and vanish at 11:39 PM. Recorded human writing covers roughly the final tenth of a second before midnight.",
+        "matter": "Seeing deep time reveals how brief modern industrial civilization is — yet how rapidly it is altering geological layers, climate, and biodiversity.",
+        "source": "USGS Geologic Time",
+        "sourceUrl": "https://www.usgs.gov/programs/national-cooperative-geologic-mapping-program"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "The oxygen you are breathing right now was originally a toxic waste gas that triggered one of Earth's largest mass extinctions.",
+        "why": "Around 2.4 billion years ago, cyanobacteria evolved oxygenic photosynthesis, splitting water with sunlight and releasing O2. To anaerobic microbes of the early Earth, oxygen was corrosive poison.",
+        "perspective": "Before the Great Oxidation Event, Earth's atmosphere had less than 0.001% free oxygen. Today it is 20.95%, enabling energy-rich aerobic metabolisms and an ozone shield.",
+        "matter": "Life did not merely adapt to Earth — life fundamentally terraformed Earth's atmosphere, oceans, and mineral diversity.",
+        "source": "NASA Astrobiology / Smithsonian",
+        "sourceUrl": "https://astrobiology.nasa.gov/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "More time separated Stegosaurus from Tyrannosaurus rex than separates Tyrannosaurus rex from humans today.",
+        "why": "We group 'dinosaurs' into a single mental era, yet non-avian dinosaurs dominated land ecosystems for ~165 million years — nearly three times the span since they went extinct.",
+        "perspective": "Stegosaurus lived ~150 million years ago (Late Jurassic), T. rex lived ~67 million years ago (Late Cretaceous, an 83-million-year gap), while humans appeared ~0.3 million years ago.",
+        "matter": "Recognizing how long dinosaur ecosystems thrived helps explain why birds — the surviving avian dinosaurs — still outnumber mammal species roughly two to one.",
+        "source": "Smithsonian National Museum of Natural History",
+        "sourceUrl": "https://naturalhistory.si.edu/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Five times in the last 500 million years, Earth lost more than 75% of its species — and the worst was driven by volcanoes, not an asteroid.",
+        "why": "At the end-Permian extinction (~252 million years ago), massive Siberian volcanic eruptions injected huge pulses of CO2 and methane, causing rapid ocean warming, acidification, and oxygen loss.",
+        "perspective": "Known as the 'Great Dying', it eliminated ~81% of marine species and ~70% of terrestrial vertebrate species, taking ecosystems millions of years to recover.",
+        "matter": "Ancient carbon-cycle disruptions serve as natural warning laboratories showing how fast ocean chemistry and food webs respond to rapid warming.",
+        "source": "USGS / MIT Paleobiology",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Earth's first 4 billion years produced almost no large fossils — then the Cambrian Explosion generated nearly every modern animal body plan in ~20 million years.",
+        "why": "Rising oxygen levels, evolving eyes and predation arms races, and Hox developmental genes unlocked rapid morphological diversification around 541–518 million years ago.",
+        "perspective": "Arthropods, mollusks, early chordates (our own ancestors), and echinoderms all appear in the fossil record within that geologically brief window.",
+        "matter": "Complex ecosystems create feedback loops: once animals began hunting and burrowing, evolution itself accelerated.",
+        "source": "Smithsonian Deep Time",
+        "sourceUrl": "https://naturalhistory.si.edu/exhibits/david-h-koch-hall-fossils-deep-time"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Mammals stayed small and mostly nocturnal for over 100 million years until an asteroid cleared ecological space 66 million years ago.",
+        "why": "Early mammals lived alongside giant dinosaurs in the shadow of dominant reptiles. After the Chicxulub impact triggered global darkness and collapsed food chains, small burrowing generalists survived.",
+        "perspective": "Within just 10 million years after the impact, mammal body sizes multiplied a thousandfold, radiating into whales, bats, primates, and elephants.",
+        "matter": "Mass extinctions don't just erase life; they unpredictably redirect which evolutionary branches inherit the planet.",
+        "source": "Smithsonian Human Origins & Paleobiology",
+        "sourceUrl": "https://humanorigins.si.edu/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Every atom of iron in your blood and calcium in your bones was forged inside dying stars billions of years before Earth formed.",
+        "why": "The Big Bang created mostly hydrogen and helium. Heavier elements — carbon, oxygen, nitrogen, iron — were fused inside massive stars and scattered by supernovae and neutron star mergers.",
+        "perspective": "Our Solar System formed ~4.54 billion years ago from a second- or third-generation cloud enriched by those ancient stellar explosions.",
+        "matter": "The famous phrase 'we are made of starstuff' is literal nuclear astrophysics, linking human biology directly to cosmic history.",
+        "source": "NASA Astrophysics",
+        "sourceUrl": "https://science.nasa.gov/astrophysics/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "For ~96% of Homo sapiens' 300,000-year existence, humans lived exclusively as mobile foragers without cities, farms, or writing.",
+        "why": "After the last Ice Age stabilized Earth's climate ~12,000 years ago (the Holocene), farming emerged independently in the Fertile Crescent, China, Mesoamerica, and elsewhere.",
+        "perspective": "Agriculture could feed far more people per square kilometre, triggering settlements, writing (~5,000 years ago), and exponential technological accumulation.",
+        "matter": "Our bodies and stress responses evolved for small foraging bands, even though we now live inside cities and digital networks built in a geological eyeblink.",
+        "source": "Smithsonian Human Origins",
+        "sourceUrl": "https://humanorigins.si.edu/evidence"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS Geologic Time",
+        "url": "https://www.usgs.gov/"
+      },
+      {
+        "label": "Smithsonian Natural History",
+        "url": "https://naturalhistory.si.edu/"
+      },
+      {
+        "label": "NASA Astrobiology",
+        "url": "https://astrobiology.nasa.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "evolution-playground",
+        "why": "See the mechanism behind deep time's branching tree: test how selection and drift reshape traits across generations."
+      },
+      {
+        "slug": "you-are-made-of",
+        "why": "Trace the star-forged elements from ancient supernovae directly into the atoms and cells inside your own body."
+      },
+      {
+        "slug": "earth-in-perspective",
+        "why": "Pair the scale of 13.8 billion years with the physical scale of the 93-billion-light-year observable cosmos."
+      }
+    ]
+  },
+  "one-second-earth": {
+    "insights": [
+      {
+        "tag": "Scale",
+        "hook": "In the single second it takes to blink, ~4.2 babies are born and ~2.0 people die worldwide — adding 2.2 humans every tick.",
+        "why": "Using the UN World Population Prospects 2024 baseline (~132 million births and ~63 million deaths per year), dividing by 31,536,000 seconds turns vast annual demographics into heartbeat-speed rates.",
+        "perspective": "That means before you finish a 10-minute walk, the planet gains roughly 1,300 more people — enough to fill a small town.",
+        "matter": "Remember these are smooth mathematical averages of annual census-based estimates, not live global sensors ticking one by one.",
+        "source": "UN World Population Prospects 2024",
+        "sourceUrl": "https://population.un.org/wpp/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Humanity emits roughly 1,185 tonnes of fossil CO2 every single second — about the mass of six blue whales every 60 seconds.",
+        "why": "The Global Carbon Budget 2024 puts annual fossil CO2 emissions at ~37.4 billion tonnes (41.6 billion tonnes including land-use change). Divided across a year, the rate is ~1,186 tonnes/s fossil (~1,319 tonnes/s total).",
+        "perspective": "Every hour, fossil emissions exceed 4.2 million tonnes — roughly 420 times the mass of the Eiffel Tower's iron structure.",
+        "matter": "Seeing emissions as a continuous per-second flow makes clear why 'flattening' emissions still adds heat: as long as the tap runs faster than sinks absorb, atmospheric CO2 climbs.",
+        "source": "Global Carbon Budget 2024",
+        "sourceUrl": "https://globalcarbonbudget.org/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Small differences per second create astonishing gaps over a year because a year holds 31,536,000 seconds.",
+        "why": "Human intuition handles linear multiplication poorly at eight-digit scales. A global average difference of just 1 event per second equals 31.5 million events annually.",
+        "perspective": "If every human on Earth saves just 1 watt-hour per day, across 8.2 billion people that equals 8.2 GWh daily — comparable to a large power plant's output.",
+        "matter": "Understanding rates versus accumulated stocks is essential in epidemiology, finance, ecology, and climate science.",
+        "source": "NIST Time & Units",
+        "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Roughly 40 to 50 lightning flashes strike somewhere in Earth's atmosphere every single second.",
+        "why": "Satellite optical sensors (such as NASA/NOAA's LIS and GLM instruments) show ~1.4 billion lightning flashes annually worldwide, mostly over tropical land.",
+        "perspective": "Every flash superheats air to ~30,000 K (five times hotter than the Sun's surface) and fixes atmospheric nitrogen into compounds that fertilize soils.",
+        "matter": "Earth is an active electrical engine, with ~1,800 thunderstorms rumbling simultaneously at any given moment.",
+        "source": "NASA Earth Observatory / NOAA",
+        "sourceUrl": "https://earthobservatory.nasa.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Earth receives ~173,000 terawatts of continuous solar energy every second — over 9,000 times humanity's total average power use.",
+        "why": "Sunlight delivers ~1,361 W/m² at the top of the atmosphere; integrated over Earth's cross-sectional disk, incoming solar power dwarfs all coal, oil, gas, and nuclear plants combined.",
+        "perspective": "One hour of sunlight striking Earth carries more energy than global human civilization uses in an entire year.",
+        "matter": "The global energy challenge isn't a shortage of energy — it is capturing, storing, and transmitting diffuse renewable energy reliably.",
+        "source": "NASA Earth Fact Sheet / IEA",
+        "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Humans consume roughly 19,000 to 20,000 MWh of primary energy every 3–4 seconds, and ~80% still comes from fossil fuels.",
+        "why": "Global primary energy consumption sits near ~180,000 TWh per year (~20.5 TW continuous power). While solar and wind are growing fastest, total energy demand has also risen.",
+        "perspective": "Converting global electricity alone requires transforming grids serving more than 8 billion people across heating, transport, steel, and concrete.",
+        "matter": "Per-second counters highlight why energy transitions take infrastructure scale, not just individual switches.",
+        "source": "Our World in Data / Energy Institute",
+        "sourceUrl": "https://ourworldindata.org/energy"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Live 'world meters' on the internet aren't connected to hospital computers or factories — they are smooth clock-driven estimates.",
+        "why": "No centralized database records every birth, death, or tonne of plastic in real time. Instead, agencies publish annual estimates (often 1–2 years lagged), and counters divide them by seconds.",
+        "perspective": "In reality, births cluster slightly by season and time of day, and ocean plastic surges sharply during monsoon floods in river basins.",
+        "matter": "Distinguishing live telemetry from smoothed demographic rates prevents false precision when interpreting global statistics.",
+        "source": "UN Population Division",
+        "sourceUrl": "https://population.un.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UN World Population Prospects 2024",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "label": "Global Carbon Budget 2024",
+        "url": "https://globalcarbonbudget.org/"
+      },
+      {
+        "label": "Our World in Data",
+        "url": "https://ourworldindata.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "counter-of-life",
+        "why": "Zoom out from per-second pulses to see how falling fertility is slowing net population growth toward a mid-century peak."
+      },
+      {
+        "slug": "how-much-is-that",
+        "why": "Explore why human brains struggle to translate per-second rates into billions and trillions."
+      },
+      {
+        "slug": "your-carbon-budget",
+        "why": "Compare Earth's 1,185-tonne-per-second fossil flow against your personal annual share."
+      }
+    ]
+  },
+  "earth-changed": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Ice-albedo feedback turns small temperature nudges into planetary amplifiers: bright ice reflects ~85% of sunlight, while dark ocean absorbs ~90%.",
+        "why": "When Arctic sea ice melts, it exposes dark seawater underneath. That water absorbs far more solar radiation, warming the region faster and melting even more ice in a self-reinforcing loop.",
+        "perspective": "Because of ice-albedo and atmospheric feedbacks, the Arctic has warmed nearly four times faster than the global average since 1979 ('Arctic amplification').",
+        "matter": "Feedbacks explain why Earth's climate does not respond strictly linearly to greenhouse gases — losing reflective surfaces amplifies the initial push.",
+        "source": "NOAA Arctic Report Card / IPCC",
+        "sourceUrl": "https://www.noaa.gov/climate"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Melting sea ice barely raises sea level at all — it is melting LAND ice (glaciers, Greenland, Antarctica) and warming ocean water that floods coasts.",
+        "why": "By Archimedes' principle, floating sea ice already displaces its own weight in water. Land ice sits on bedrock; when it melts or slides into the sea, it adds new water mass to the ocean.",
+        "perspective": "Thermal expansion of warming seawater accounts for roughly one-third of modern sea-level rise (~100+ mm since 1993), while melting land ice accounts for roughly two-thirds.",
+        "matter": "Greenland holds ~7.4 metres of potential sea-level rise and Antarctica ~58 metres — slow processes over centuries, but nearly irreversible on human timescales once destabilized.",
+        "source": "NASA Sea Level Change",
+        "sourceUrl": "https://sealevel.nasa.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Doubling atmospheric CO2 from 280 to 560 ppm traps only a small fraction of outgoing heat directly — water vapor doubles that warming.",
+        "why": "A warmer atmosphere holds ~7% more water vapor per 1°C of warming (Clausius-Clapeyron relation). Water vapor is itself a potent greenhouse gas, multiplying CO2's direct effect.",
+        "perspective": "Without any greenhouse gases (CO2, H2O, CH4), Earth's average surface temperature would plunge from ~15°C to around -18°C — a frozen snowball.",
+        "matter": "Because water vapor condenses quickly (as rain), it acts as a fast amplifier controlled by long-lived gases like CO2, which linger in the atmosphere-ocean system for centuries.",
+        "source": "IPCC AR6 / NASA Climate",
+        "sourceUrl": "https://science.nasa.gov/climate-change/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Planting trees in snowy boreal latitudes can sometimes warm the planet locally rather than cool it.",
+        "why": "Dark evergreen needles absorb far more winter sunlight than bright, reflective snowfields. In high latitudes, that lower albedo can outweigh the cooling effect of carbon storage.",
+        "perspective": "Tropical reforestation delivers the strongest climate win: rapid carbon uptake, cloud formation that reflects sunlight, and rich biodiversity protection.",
+        "matter": "Effective climate restoration depends on biome ecology — 'where' and 'what' you restore matters as much as total tree count.",
+        "source": "IPCC Special Report on Climate and Land",
+        "sourceUrl": "https://www.ipcc.ch/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Cold, salty water sinking near Greenland helps drive a global ocean conveyor belt — and fresh meltwater can slow it down.",
+        "why": "The Atlantic Meridional Overturning Circulation (AMOC) carries warm tropical water north toward Europe, where it cools, becomes dense and salty, and sinks. Fresh glacial meltwater lowers density and weakens sinking.",
+        "perspective": "AMOC moves roughly 15–20 million cubic metres of water per second — more than 80 times the flow of the Amazon River.",
+        "matter": "Climate models project AMOC weakening this century, shifting monsoon belts, cooling parts of the North Atlantic, and raising sea levels along North America's east coast.",
+        "source": "NOAA Ocean Service / IPCC AR6",
+        "sourceUrl": "https://oceanservice.noaa.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "The difference between +1.5°C and +2.0°C of global warming isn't mild — it can double extreme heat exposure and erase most tropical coral reefs.",
+        "why": "Global mean temperature averages oceans (which warm slowly) and land (which warms faster). Plus, moving the mean shifts extreme weather tails disproportionately.",
+        "perspective": "IPCC AR6 estimates 70–90% coral reef decline at +1.5°C versus >99% loss at +2.0°C, alongside sharply higher risks of irreversible permafrost thaw.",
+        "matter": "Every tenth of a degree avoided preserves real ecosystems, coastlines, and agricultural stability.",
+        "source": "IPCC AR6 Synthesis Report",
+        "sourceUrl": "https://www.ipcc.ch/report/ar6/syr/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Earth's oceans have absorbed over 90% of the excess heat trapped by greenhouse gases since 1971 — masking how much energy has accumulated.",
+        "why": "Water has roughly four times the specific heat capacity of air and the ocean holds over 1,000 times the mass of the atmosphere.",
+        "perspective": "That absorbed ocean heat equals several Hiroshima-scale energy equivalents per second — yet raises average ocean temperature by fractions of a degree because water holds so much energy.",
+        "matter": "Even if emissions stopped tomorrow, deep ocean warmth ensures sea levels will continue adjusting for centuries.",
+        "source": "NOAA NCEI / NASA",
+        "sourceUrl": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Climate Change",
+        "url": "https://science.nasa.gov/climate-change/"
+      },
+      {
+        "label": "NOAA Climate",
+        "url": "https://www.noaa.gov/climate"
+      },
+      {
+        "label": "IPCC AR6",
+        "url": "https://www.ipcc.ch/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "your-carbon-budget",
+        "why": "Connect planetary tipping points directly to the remaining global carbon budget and individual emissions."
+      },
+      {
+        "slug": "everyone-lived-like-you",
+        "why": "See how 8.2 billion lifestyles scale into atmospheric CO2 concentrations."
+      },
+      {
+        "slug": "what-if",
+        "why": "Explore even more extreme planetary thought experiments — like losing the Moon or stopping Earth's spin."
+      }
+    ]
+  },
+  "how-rare": {
+    "insights": [
+      {
+        "tag": "Misconception",
+        "hook": "Multiplying trait percentages like 10% × 40% × 50% almost always exaggerates how rare you are.",
+        "why": "The product rule $P(A \\text{ and } B) = P(A) \\times P(B)$ only holds when traits are statistically independent. In real human populations, traits cluster tightly by geography, genetics, age, and income.",
+        "perspective": "Owning a passport (~60–70% in some wealthy countries, much lower globally) strongly correlates with flying on a plane, speaking a second language, and having broadband internet.",
+        "matter": "Mistaking correlated events for independent ones is one of the most common errors in forensic science, finance, and everyday statistics.",
+        "source": "Our World in Data / Statistical Reasoning",
+        "sourceUrl": "https://ourworldindata.org/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Even a 'one-in-a-million' combination of traits occurs ~8,200 times across today's 8.2 billion humans.",
+        "why": "Individual probability and population-level frequency are opposites in intuition: tiny probabilities multiplied by massive sample sizes guarantee frequent occurrences.",
+        "perspective": "If something happens to just 0.0001% of people each day, it happens over 8,000 times daily worldwide — enough to fill social media feeds with 'miracles'.",
+        "matter": "Understanding large-N inevitability explains why 'coincidences' happen constantly without needing special causes.",
+        "source": "UN Population Division",
+        "sourceUrl": "https://population.un.org/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "In a room of just 23 people, there is over a 50% chance that two share a birthday — because pairs grow faster than people.",
+        "why": "Your mind asks 'how likely is someone to share MY birthday?' (22 comparisons). Actually, any pair can match: 23 people form $\\frac{23 \\times 22}{2} = 253$ distinct pairs!",
+        "perspective": "By 57 people, the number of pairs jumps to 1,596, pushing the probability of at least one shared birthday past 99%.",
+        "matter": "The same quadratic pair-scaling powers cryptographic hash collisions and helps explain why unexpected overlaps appear in small social groups.",
+        "source": "NRICH Mathematics",
+        "sourceUrl": "https://nrich.maths.org/"
+      },
+      {
+        "tag": "Science",
+        "hook": "About 10–11% of humans worldwide are left-handed — a ratio that has stayed remarkably stable for at least 5,000 years of art and tools.",
+        "why": "Handedness reflects complex polygenic brain lateralization combined with subtle developmental randomness. Evolutionary game theory suggests frequency-dependent balance: a rare left-handed minority gains surprise advantages in face-to-face competition.",
+        "perspective": "Even among identical twins sharing 100% of their DNA, roughly 1 in 5 pairs have opposite handedness — proving genetics isn't the sole author.",
+        "matter": "Stability across cultures shows how biology and developmental noise interact to preserve human diversity.",
+        "source": "Papadatou-Pastou et al. / PubMed Meta-analysis",
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Roughly 65–85% of people can roll their tongue, and scientists showed decades ago it is NOT a simple single-gene Mendelian trait.",
+        "why": "Classic school biology textbooks often used tongue-rolling as a neat dominant/recessive gene example. Twin studies revealed identical twins frequently disagree on tongue-rolling, proving learned muscle control and multiple genes play roles.",
+        "perspective": "Even many 'classic' human traits (eye color, attached earlobes) turn out to involve dozens of genes rather than a single textbook switch.",
+        "matter": "Simple genetic myths remind us to treat binary biological categories carefully.",
+        "source": "Smithsonian / University of Delaware Genetics",
+        "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Out of roughly 117 billion Homo sapiens who have ever lived, about 7% are alive right now.",
+        "why": "For most of human history, high infant mortality and slow population growth kept global population small. Over the last 200 years, public health, sanitation, and vaccines caused rapid expansion.",
+        "perspective": "Population Reference Bureau estimates ~117 billion total human births since ~190,000 BCE, meaning roughly 1 in every 14 humans ever born is breathing today.",
+        "matter": "Today's living generation has an unprecedented concentration of minds, scientists, and collective impact.",
+        "source": "Population Reference Bureau",
+        "sourceUrl": "https://www.prb.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UN Population Division",
+        "url": "https://population.un.org/"
+      },
+      {
+        "label": "World Bank Data",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "label": "Population Reference Bureau",
+        "url": "https://www.prb.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "probability-machine",
+        "why": "Test the Birthday Paradox and independent vs dependent probabilities live with thousands of trials."
+      },
+      {
+        "slug": "birth-location",
+        "why": "See how one of the biggest 'uncorrelated' lotteries — where you happen to be born — shapes life expectancy and schooling."
+      },
+      {
+        "slug": "where-time-goes",
+        "why": "Once you understand how rare your life is, explore how 24-hour habits shape your finite decades."
+      }
+    ]
+  },
+  "animal-kingdom": {
+    "insights": [
+      {
+        "tag": "Scale",
+        "hook": "A blue whale's heart can weigh ~180 kg and beat just twice per minute during deep dives — while an Etruscan shrew's heart beats over 1,200 times per minute.",
+        "why": "Kleiber's law links body mass to metabolic rate: tiny mammals lose heat rapidly through their huge surface-area-to-volume ratio and must burn energy furiously just to stay warm.",
+        "perspective": "A blue whale (up to ~150,000 kg) outweighs an Etruscan shrew (~1.8 grams) by roughly 80 million times — about the ratio between a single grain of rice and an adult elephant.",
+        "matter": "Despite this 80-million-fold mass span, most mammals average roughly 1 to 1.5 billion heartbeats over a natural lifespan (humans are an exception, reaching ~2.5–3 billion thanks to medicine).",
+        "source": "Animal Diversity Web / PNAS Metabolic Scaling",
+        "sourceUrl": "https://animaldiversity.org/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "The peregrine falcon isn't just fast — at >320 km/h in a dive, it evolved special bony cones inside its nostrils so the air rush doesn't burst its lungs.",
+        "why": "At extreme dive speeds, air pressure entering the nostrils would overwhelm normal bird lungs. Baffles slow the airflow smoothly — the exact aerodynamic principle later used in supersonic jet engine intakes!",
+        "perspective": "In level flight a peregrine cruises around 65–90 km/h, but gravity plus streamlined tucked wings make its hunting stoop the fastest locomotion in the animal kingdom.",
+        "matter": "Speed is never free: specialized diving anatomy sacrifices endurance hovering and heavy-load flight.",
+        "source": "Cornell Lab of Ornithology",
+        "sourceUrl": "https://www.allaboutbirds.org/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "A cheetah can hit ~93–105 km/h in 3 seconds, yet must quit the chase within ~20–30 seconds.",
+        "why": "Sprinting relies on fast-twitch anaerobic muscle fibers and flexible spinal springs, generating enormous heat and oxygen debt. Contrary to older myths, research showed cheetahs often pause after chases as much from vigilance against kleptoparasites (lions/hyenas) and recovery as overheating.",
+        "perspective": "Over a marathon, a fit human or an African wild dog easily outlasts a cheetah; the cheetah traded endurance and bite strength for lightweight acceleration.",
+        "matter": "Evolution optimizes trade-offs, not 'best overall' stats — every superpower carries an energetic or structural price.",
+        "source": "Royal Veterinary College / ADW",
+        "sourceUrl": "https://animaldiversity.org/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Mantis shrimp have 12 to 16 types of color photoreceptors (humans have 3), yet they actually distinguish fine color shades WORSE than humans.",
+        "why": "Rather than blending signals in a large visual cortex like humans do, mantis shrimp appear to scan colors like a barcode reader for ultra-fast target recognition without heavy brain processing.",
+        "perspective": "Humans combine just 3 cones (red, green, blue) to distinguish millions of hues; mantis shrimp trade nuanced color mixing for instant reaction speed in bright reef combat.",
+        "matter": "More sensors doesn't mean 'better human vision' — animal senses are tuned to each species' ecological problem.",
+        "source": "University of Queensland Sensory Neurobiology",
+        "sourceUrl": "https://www.nature.com/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Greenland sharks can live 250 to ~400+ years, making some swimming today older than the United States or Isaac Newton's Principia.",
+        "why": "Radiocarbon dating of eye-lens proteins (which grow in layers without turnover) revealed extreme longevity driven by frigid Arctic water (-1 to 5°C) slowing cellular metabolism and oxidative damage.",
+        "perspective": "Female Greenland sharks may not even reach sexual maturity until around 150 years of age.",
+        "matter": "Slow-maturing species are acutely vulnerable to overfishing because a depleted population needs centuries to rebuild.",
+        "source": "Nielsen et al., Science (2016)",
+        "sourceUrl": "https://www.science.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Octopuses have ~500 million neurons — comparable to a dog — yet two-thirds of those neurons live inside their arms, not their central brain.",
+        "why": "With eight flexible arms lacking bones, controlling infinite degrees of freedom from one central brain would create massive bottlenecks. Each arm processes touch, taste, and local reflexes semi-independently.",
+        "perspective": "Their last common ancestor with humans was a simple worm-like creature ~600 million years ago, meaning complex intelligence evolved twice along completely separate branches.",
+        "matter": "Studying cephalopods expands our definition of intelligence beyond vertebrates and centralized brains.",
+        "source": "Smithsonian Ocean / Cell",
+        "sourceUrl": "https://ocean.si.edu/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Bar-headed geese migrate directly over the Himalayas above 7,000 metres — where oxygen levels are under 40% of sea level.",
+        "why": "Birds breathe with unidirectional air sacs rather than tidal in-and-out lungs, plus bar-headed geese have specialized hemoglobin with ultra-high oxygen affinity and denser capillary networks in flight muscles.",
+        "perspective": "At 8,000 m, an unacclimatized human loses consciousness within minutes; these geese flap strenuously across mountain passes.",
+        "matter": "Physiological adaptations let life colonize nearly every atmospheric and oceanic extreme on Earth.",
+        "source": "PNAS / Scott et al. Avian Physiology",
+        "sourceUrl": "https://www.pnas.org/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "A single colony of leafcutter ants acts like a superorganism that farms fungus underground and moves tonnes of soil — rivaling large herbivores in rainforest ecology.",
+        "why": "Individual ants weigh milligrams, but millions of sterile workers divide labor into foragers, soldiers, nurses, and waste managers, cultivating fungal gardens they feed with cut leaves.",
+        "perspective": "In tropical South America, leafcutter ants consume more plant foliage than all mammalian herbivores in the same forest combined.",
+        "matter": "Ecological importance has little to do with body size; small social invertebrates engineer entire habitats.",
+        "source": "Smithsonian Tropical Research Institute",
+        "sourceUrl": "https://stri.si.edu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Animal Diversity Web",
+        "url": "https://animaldiversity.org/"
+      },
+      {
+        "label": "IUCN Red List",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "label": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "human-sized-animals",
+        "why": "Why couldn't a 2-gram shrew or 5-milligram ant just scale up to human height? The square-cube law explains."
+      },
+      {
+        "slug": "animal-olympics",
+        "why": "Compare how evolution's trade-offs play out across speed, jump height, endurance, and relative strength."
+      },
+      {
+        "slug": "you-are-made-of",
+        "why": "Human cells, metabolism, and microbial partners share the same biological architecture seen across the animal kingdom."
+      }
+    ]
+  },
+  "human-sized": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "If you scale an animal's height by 10×, its surface area grows 100× ($10^2$) — but its weight explodes by 1,000× ($10^3$).",
+        "why": "Galileo discovered this 'square-cube law' in 1638: muscle and bone strength depend on cross-sectional area ($L^2$), whereas body mass depends on volume ($L^3$). Scaling up inevitably makes weight outrun strength.",
+        "perspective": "Make an ant 100× longer (from 1 cm to 1 m): its leg cross-section becomes 10,000× stronger, but its body becomes 1,000,000× heavier — 100× more stress per square millimetre of leg!",
+        "matter": "This geometric law explains why giant insects only exist in movies and why real giants like elephants must have thick, pillar-like legs.",
+        "source": "Britannica: Square-Cube Law / Galileo (1638)",
+        "sourceUrl": "https://www.britannica.com/science/square-cube-law"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "An ant isn't 'stronger' than a human because of superior muscle fibers — it seems strong only because it is tiny.",
+        "why": "Insect muscle generates roughly the same force per square centimetre as mammal muscle. Because an ant's mass is minuscule, lifting 20× its tiny weight requires very little absolute force.",
+        "perspective": "If an ant were scaled up to human size (say 70 kg), its relative lifting ratio would drop by ~100×, leaving it struggling even to support its own heavy chitin shell.",
+        "matter": "Relative strength ('times body weight') automatically favors small creatures and cannot be compared fairly without accounting for scale.",
+        "source": "Journal of Experimental Biology",
+        "sourceUrl": "https://journals.biologists.com/jeb"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "A human-sized insect would suffocate in seconds even before its legs snapped.",
+        "why": "Insects don't have lungs or hemoglobin-rich blood carrying oxygen; they breathe passively through tiny branching air tubes (tracheae) that diffuse oxygen directly into tissues.",
+        "perspective": "Diffusion works great across millimetres, but becomes hopelessly slow across tens of centimetres. Even during the Carboniferous period (~300 million years ago), when atmospheric oxygen hit ~30–35%, the largest dragonflies still had wingspans under 75 cm.",
+        "matter": "Body size forces entire organ systems — lungs, closed blood vessels, and hearts — to evolve just to supply deep internal cells.",
+        "source": "PNAS / Paleobiology Oxygen Limits",
+        "sourceUrl": "https://www.pnas.org/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "Shrink an elephant to the size of a mouse and it would freeze to death unless it ate nearly its own body weight every day.",
+        "why": "Heat is generated by volume ($L^3$) and lost through skin surface area ($L^2$). Tiny animals have massive surface area relative to their internal heat engine.",
+        "perspective": "A 2-gram Etruscan shrew must eat up to twice its body weight daily and keep its heart pounding at 1,200 bpm, whereas an elephant eats ~4–5% of its body mass and struggles to shed excess heat.",
+        "matter": "Surface-to-volume cooling explains Bergmann's rule: Arctic mammals like polar bears tend to be larger and rounder than tropical relatives.",
+        "source": "Kleiber's Law / Nature Education",
+        "sourceUrl": "https://www.nature.com/scitable/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Drop a mouse down a mine shaft and it walks away; drop a horse and it is killed — purely because of air resistance vs weight.",
+        "why": "As J.B.S. Haldane famously wrote in 'On Being the Right Size' (1926), air drag depends on cross-sectional surface area ($L^2$), while gravitational pull depends on mass ($L^3$).",
+        "perspective": "A tiny spider or ant has a terminal velocity so low that falling from a skyscraper barely bruises it; an elephant breaks bones from a few metres.",
+        "matter": "Gravity feels completely different depending on your size: to insects, surface tension and wind matter more than gravity.",
+        "source": "Haldane (1926) / Biomechanics",
+        "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Blue whales could only evolve to 150+ tonnes because buoyancy in seawater cancels their weight.",
+        "why": "Water supports body mass uniformly from all sides instead of concentrating 150 tonnes onto four ankle joints. Beached whales suffocate partly because their own chest weight crushes their lungs on land.",
+        "perspective": "The heaviest known land dinosaurs (titanosaurs like Patagotitan) topped out around 50–70 tonnes — roughly a third to half a blue whale's peak mass.",
+        "matter": "Physics, not just genetics, sets an upper ceiling on how large terrestrial life can grow.",
+        "source": "Smithsonian Ocean / Paleobiology",
+        "sourceUrl": "https://ocean.si.edu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Britannica: Square-Cube Law",
+        "url": "https://www.britannica.com/science/square-cube-law"
+      },
+      {
+        "label": "NCBI Biomechanics",
+        "url": "https://www.ncbi.nlm.nih.gov/"
+      },
+      {
+        "label": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "animal-kingdom",
+        "why": "Browse real animals from 2-gram shrews to 150-tonne whales to see how body plans adapt to each scale."
+      },
+      {
+        "slug": "animal-olympics",
+        "why": "Discover why relative strength champions like dung beetles win by weight ratio rather than brute physics."
+      },
+      {
+        "slug": "scale-of-everything",
+        "why": "Explore how physical forces themselves shift from quantum and surface-tension scales up to gravity."
+      }
+    ]
+  },
+  "survival-simulator": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Predator and prey populations rarely settle at a fixed number — they naturally chase each other in delayed waves.",
+        "why": "Lotka-Volterra dynamics explain the lag: abundant prey lets predators reproduce rapidly; rising predators eventually overhunt prey; prey crash; starving predators decline; and surviving prey rebound.",
+        "perspective": "Hudson Bay fur-trapping records from 1845 to 1935 famously revealed ~10-year cycles between snowshoe hares and Canada lynx.",
+        "matter": "Because peak predator numbers lag behind peak prey numbers, harvesting or culling during a swing can accidentally deepen a collapse.",
+        "source": "NPS Ecology / Krebs et al. (Snowshoe Hare Cycles)",
+        "sourceUrl": "https://www.nps.gov/subjects/ecology/index.htm"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Removing wolves from Yellowstone didn't just increase elk — it actually changed how the rivers flowed.",
+        "why": "Without wolves keeping elk moving, elk overgrazed riverside willows and aspens. Losing tree roots eroded riverbanks, widened shallow channels, and displaced beavers and songbirds — a textbook 'trophic cascade'.",
+        "perspective": "When wolves were reintroduced in 1995, vegetation recovered along banks in many areas, illustrating how a handful of apex predators can reshape physical landscapes.",
+        "matter": "Ecosystems are interconnected networks; removing or restoring a keystone species sends ripples down through herbivores, plants, and even geology.",
+        "source": "USGS / National Park Service Yellowstone",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf-restoration.htm"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "A predator that becomes 'too efficient' at hunting doesn't win — it drives both itself and its prey extinct.",
+        "why": "If predators catch every prey animal faster than prey can reproduce or hide, prey drop to zero and predators starve shortly after. Shelter, patchy habitat, and seasonal refuges stabilize coexistence.",
+        "perspective": "Classic laboratory experiments with mites on oranges showed predators went extinct in days unless barriers slowed them down.",
+        "matter": "Habitat complexity — hedgerows, fallen logs, coral crevices — is literally what prevents ecosystems from collapsing.",
+        "source": "USGS Ecosystems",
+        "sourceUrl": "https://www.usgs.gov/ecosystems"
+      },
+      {
+        "tag": "Science",
+        "hook": "Every ecosystem hits a carrying capacity ($K$) set by limiting resources — overshooting it triggers sharp crashes.",
+        "why": "Populations grow exponentially while food and space are abundant, then collide with finite sunlight, water, or shelter. Disease and starvation intensify steeply near or above carrying capacity.",
+        "perspective": "When 29 reindeer were introduced to predator-free St. Matthew Island in 1944, their numbers exploded to 6,000 by 1963 — then crashed to 42 after stripping all winter lichen.",
+        "matter": "Carrying capacity fluctuates with drought and climate, meaning stable average harvests can suddenly become unsustainable during bad years.",
+        "source": "USGS / Ecological Modeling",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Sea otters keep kelp forests alive — and healthy kelp forests lock away carbon and shield coasts from storms.",
+        "why": "Sea otters eat sea urchins. Where otters disappeared due to historical fur hunting, urchins multiplied unchecked and chewed whole underwater kelp forests down into barren 'urchin barrens'.",
+        "perspective": "Areas with thriving sea otters hold dramatically higher kelp biomass and fish nursery diversity than nearby otter-free reefs.",
+        "matter": "Protecting one keystone predator often saves hundreds of dependent species far more cheaply than artificial restoration.",
+        "source": "Monterey Bay Aquarium / USGS",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "When a collapsed ecosystem recovers, it frequently settles into a different 'alternative stable state' rather than returning to its original form.",
+        "why": "Once native plants or corals are replaced by invasive grasses or algae, those newcomers alter soil chemistry, fire cycles, or shading in ways that lock out original species.",
+        "perspective": "A coral reef overgrown by turf algae makes it nearly impossible for baby coral polyps to attach, even if water quality improves.",
+        "matter": "Preventing ecosystem collapse is vastly easier than rebuilding one after a tipping point.",
+        "source": "IPCC / Resilience Ecology",
+        "sourceUrl": "https://www.ipcc.ch/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Park Service Ecology",
+        "url": "https://www.nps.gov/subjects/ecology/index.htm"
+      },
+      {
+        "label": "USGS Ecosystems",
+        "url": "https://www.usgs.gov/ecosystems"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "build-your-own-ecosystem",
+        "why": "Design a multi-level food web with producers and decomposers to see how the 10% energy rule constrains predators."
+      },
+      {
+        "slug": "endangered-species",
+        "why": "See how real-world trophic cascades and habitat corridors rescued species like the Iberian lynx."
+      },
+      {
+        "slug": "evolution-playground",
+        "why": "Zoom in from population numbers to how predation actually changes traits over generations."
+      }
+    ]
+  },
+  "endangered-species": {
+    "insights": [
+      {
+        "tag": "Surprising",
+        "hook": "In June 2024, the Iberian lynx was officially downlisted from Endangered to Vulnerable — surging from just 62 mature adults in 2001 to over 2,000 total cats today.",
+        "why": "Conservationists didn't just fence off lynx; they restored wild European rabbit populations (90% of the lynx's diet), built wildlife underpasses across highways, bred lynxes for genetic diversity, and partnered with local landowners across Spain and Portugal.",
+        "perspective": "Moving an apex carnivore back from 62 breeding adults proves that coordinated habitat, prey, and policy action can reverse seemingly hopeless declines.",
+        "matter": "Extinction is not inevitable when root causes (prey loss, roadkill, poaching) are addressed systematically.",
+        "source": "IUCN Red List (June 2024)",
+        "sourceUrl": "https://www.iucnredlist.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Mountain gorillas are the only great ape subspecies whose wild population has grown — rising from ~620 in 1989 to over 1,063 today.",
+        "why": "In 2018 the IUCN downlisted mountain gorillas from Critically Endangered to Endangered thanks to daily ranger protection, 'gorilla doctors' treating snare wounds and respiratory infections, and eco-tourism sharing revenue with local communities.",
+        "perspective": "Still, with ~1,063 individuals confined to two tiny forest islands (Virunga Massif and Bwindi), one human cold outbreak or habitat encroachment remains dangerous.",
+        "matter": "Extreme protection works, especially when neighboring communities benefit directly from living wildlife.",
+        "source": "IUCN Red List / IGCP",
+        "sourceUrl": "https://www.iucnredlist.org/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Fewer than ~10 vaquitas survive in Mexico's Gulf of California — making it the rarest marine mammal on Earth.",
+        "why": "The vaquita isn't hunted directly; it drowns as accidental bycatch in illegal gillnets set for the totoaba fish, whose swim bladder commands high black-market prices.",
+        "perspective": "Acoustic monitoring confirms surviving females are still having calves — meaning the species could still recover if gillnets were truly kept out of its tiny refuge.",
+        "matter": "Bycatch shows how demand for one wildlife product can silently drive an unrelated neighbor species to extinction.",
+        "source": "IUCN Cetacean Specialist Group",
+        "sourceUrl": "https://www.iucnredlist.org/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Chopping a large forest into two disconnected halves destroys far more than 50% of its wildlife value.",
+        "why": "Habitat fragmentation isolates small populations, preventing mates from dispersing and causing inbreeding depression. Edges also dry out and expose interior species to wind, invasive weeds, and hunters.",
+        "perspective": "Connecting forest fragments with narrow green wildlife bridges or forest corridors can double effective genetic diversity without expanding total parkland.",
+        "matter": "Mapping connectivity matters as much as counting total protected hectares.",
+        "source": "IUCN / Conservation Biology",
+        "sourceUrl": "https://www.iucnredlist.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "An 'Endangered' status on the IUCN Red List isn't based only on how few individuals are left — rate of decline and tiny range size matter just as much.",
+        "why": "A frog with 100,000 individuals living on one single mountain slope could vanish in one drought or fungus outbreak, qualifying as Critically Endangered even with large numbers.",
+        "perspective": "Of over 160,000 species assessed on the IUCN Red List, more than 45,000 are threatened with extinction — including ~41% of amphibians.",
+        "matter": "Standardized scientific criteria prevent conservation money from going only to charismatic large mammals.",
+        "source": "IUCN Red List Summary Statistics",
+        "sourceUrl": "https://www.iucnredlist.org/resources/summary-statistics"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Amur leopards rebounded from roughly 20–30 wild cats in the early 2000s to around 130 individuals today — yet genetic bottlenecks remain a hidden threat.",
+        "why": "When a population squeezes through a tiny bottleneck of a few dozen individuals, rare genetic diversity is permanently lost, lowering disease resistance and fertility even after numbers grow.",
+        "perspective": "Transboundary protection across Russia's Land of the Leopard National Park and China's Northeast Tiger and Leopard National Park gave cubs room to disperse.",
+        "matter": "Counting heads alone misses genetic health; conservation must save populations *before* they hit double digits.",
+        "source": "IUCN / Wildlife Conservation Society",
+        "sourceUrl": "https://www.iucnredlist.org/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Before commercial whaling bans, humpback whale populations collapsed by over 90% — today many regional populations have rebounded past 80,000 globally.",
+        "why": "International treaties halting industrial whaling in the 1980s allowed long-lived whales to breed uninterrupted across ocean basins.",
+        "perspective": "Whales also fertilize surface oceans with iron-rich waste ('whale pump'), boosting phytoplankton that absorb carbon and feed fish.",
+        "matter": "Global policy agreements can succeed at oceanic scale when enforcement matches science.",
+        "source": "NOAA Fisheries / IUCN",
+        "sourceUrl": "https://www.fisheries.noaa.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IUCN Red List",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "label": "WWF Species Directory",
+        "url": "https://www.worldwildlife.org/species"
+      },
+      {
+        "label": "NOAA Fisheries",
+        "url": "https://www.fisheries.noaa.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "value-of-a-life",
+        "why": "Step back from single endangered species to see the global picture: 96% of mammalian biomass is now humans and livestock."
+      },
+      {
+        "slug": "survival-simulator",
+        "why": "Experiment with how small habitat shocks and prey loss trigger population crashes."
+      },
+      {
+        "slug": "animal-kingdom",
+        "why": "Compare traits across thriving and threatened species to see why slow-reproducing specialists need more protection."
+      }
+    ]
+  },
+  "value-life": {
+    "insights": [
+      {
+        "tag": "Perspective",
+        "hook": "Of all mammalian biomass on Earth today, ~60% is livestock, ~36% is humans, and only ~4% is wild mammals.",
+        "why": "A landmark 2018 PNAS census by Bar-On, Phillips, and Milo measured the carbon mass of all life on Earth (~550 gigatonnes of carbon). Humanity's agricultural footprint now dwarfs every wild whale, elephant, deer, and bat combined.",
+        "perspective": "Domestic poultry alone outweighs all wild birds on Earth roughly three to one (~70% vs ~30% of avian biomass).",
+        "matter": "Recognizing how much land and biomass food systems occupy makes clear why dietary shifts and habitat restoration are intertwined.",
+        "source": "Bar-On, Phillips & Milo, PNAS (2018)",
+        "sourceUrl": "https://www.pnas.org/doi/10.1073/pnas.1711842115"
+      },
+      {
+        "tag": "Scale",
+        "hook": "Around 80+ billion land animals are slaughtered for food annually — and trillions of wild fish are caught, alongside massive uncounted bycatch.",
+        "why": "FAO agricultural statistics track terrestrial livestock fairly closely (~80B+ chickens, pigs, cattle, sheep), while wild fisheries are reported in weight (tonnes) rather than headcount, making individual fish estimates wide ranges (~1–2+ trillion/year).",
+        "perspective": "Being transparent about confidence levels matters: livestock numbers come from reported national agricultural tallies, while wild fish and insect figures are broad extrapolations.",
+        "matter": "Even small percentage shifts toward plant-rich meals or selective fishing gear translate into billions of individual animal lives spared.",
+        "source": "FAOSTAT / Our World in Data",
+        "sourceUrl": "https://ourworldindata.org/meat-production"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Agriculture occupies nearly half of Earth's habitable land — and roughly 77–80% of that agricultural land goes to livestock grazing and feed crops.",
+        "why": "Because animals burn most calories they eat just moving and staying warm (the 10% trophic energy loss), producing meat and dairy requires far more land than growing crops for humans directly.",
+        "perspective": "Yet livestock supply only ~18% of global calories and ~37% of protein — meaning shifting land use could feed humanity while freeing continent-sized areas for wildlife recovery.",
+        "matter": "Habitat destruction is the #1 driver of species extinction, and food-system land efficiency is one of its biggest levers.",
+        "source": "Our World in Data / Poore & Nemecek (Science 2018)",
+        "sourceUrl": "https://ourworldindata.org/global-land-for-agriculture"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Simple wildlife overpasses and underpasses along highways can slash animal-vehicle collisions by 80–90% in targeted corridors.",
+        "why": "Animals move seasonally to find water, mates, and winter shelter. When highways slice across migration paths, animals cross blindly at night; vegetated bridges with fencing funnel them safely over traffic.",
+        "perspective": "In Banff National Park, Canada, wildlife crossings have documented hundreds of thousands of safe crossings by bears, wolves, elk, and lynx.",
+        "matter": "Engineering solutions can save both animal lives and human motorists simultaneously.",
+        "source": "USGS / Parks Canada Wildlife Crossings",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Modifying fishing gear — like adding turtle excluder devices or weighted lines with streamer flags — can cut seabird and sea turtle bycatch by 70–95%.",
+        "why": "Many marine deaths are accidental: seabirds dive for baited hooks before longlines sink, and turtles become trapped in shrimp trawls. Simple escape hatches and sinking weights solve the physics of the trap.",
+        "perspective": "South Africa's hake fishery cut albatross bycatch by over 90% simply by adding bird-scaring tori lines and night setting.",
+        "matter": "Targeted, low-cost engineering often delivers immediate, verifiable reductions in wildlife suffering.",
+        "source": "NOAA Bycatch Reduction / BirdLife International",
+        "sourceUrl": "https://www.fisheries.noaa.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Comparing impact scales isn't about placing a rupee or dollar price on a creature's life — it's about seeing where empathy can do the greatest good.",
+        "why": "Every rescue sanctuary heals individual animals, while systemic changes in land use, food choices, and conservation policy prevent millions of harms upstream.",
+        "perspective": "Just as preventive medicine saves more people than emergency rooms alone, upstream habitat and consumption choices complement hands-on animal care.",
+        "matter": "Thoughtful compassion combines direct kindness to individuals in front of us with awareness of large-scale systems.",
+        "source": "UNEP / IUCN Conservation Frameworks",
+        "sourceUrl": "https://www.unep.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PNAS Global Biomass Census (Bar-On et al., 2018)",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.1711842115"
+      },
+      {
+        "label": "Our World in Data: Land Use & Agriculture",
+        "url": "https://ourworldindata.org/global-land-for-agriculture"
+      },
+      {
+        "label": "IUCN Red List",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "endangered-species",
+        "why": "Explore the flip side: how protected corridors and prey restoration pull endangered species back from the brink."
+      },
+      {
+        "slug": "everyone-lived-like-you",
+        "why": "Test how diet and consumption choices scale across 8.2 billion people."
+      },
+      {
+        "slug": "build-your-own-ecosystem",
+        "why": "See the 10% trophic energy law in action — explaining why meat production needs vastly more land than crops."
+      }
+    ]
+  },
+  "life-weeks": {
+    "insights": [
+      {
+        "tag": "Perspective",
+        "hook": "An 80-year human life holds just 4,160 weeks — small enough that every single week fits on one poster.",
+        "why": "Years feel abstract and distant, while days feel endlessly replaceable. Counting in weeks creates a visual middle ground: long enough to hold a project or season, short enough that the whole grid stays visible at once.",
+        "perspective": "At 25 years old, you've lived ~1,300 weeks; at 50, ~2,600. A four-year university degree is roughly 208 squares.",
+        "matter": "Seeing time visually helps shift decisions from 'someday' to 'which season of squares am I investing this in?'",
+        "source": "UN World Population Prospects 2024",
+        "sourceUrl": "https://population.un.org/wpp/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "For most of human history, global life expectancy at birth hovered around 28 to 35 years — today it is 73.3 years (UN 2024).",
+        "why": "Ancient humans didn't automatically drop dead at 32; high infant and child mortality pulled the *average* down dramatically. Clean water, sanitation, antibiotics, vaccines, and nutrition doubled global life expectancy in roughly 150 years.",
+        "perspective": "In 1900, global life expectancy was ~32 years. Every single decade since 1950 has added roughly 2–3 years to the global human average.",
+        "matter": "Public health infrastructure, rather than biological evolution, gave billions of people decades of extra life.",
+        "source": "Our World in Data / UN WPP 2024",
+        "sourceUrl": "https://ourworldindata.org/life-expectancy"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "A country's life expectancy at birth (e.g. 73.3 years) is NOT a prediction for how long an adult alive today will live.",
+        "why": "Life expectancy at birth includes everyone who dies in infancy or childhood. Once you survive past age 5 or age 30, your remaining expected lifespan rises noticeably above the 'at birth' figure.",
+        "perspective": "Furthermore, period life tables assume future death rates stay frozen at today's snapshot — ignoring both future medical breakthroughs and unexpected crises.",
+        "matter": "Understanding statistical averages prevents treating a population metric like a personal countdown timer.",
+        "source": "World Bank / WHO Life Tables",
+        "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+      },
+      {
+        "tag": "Scale",
+        "hook": "If you sleep 8 hours a night over an 80-year life, you spend ~26.7 years (nearly 1,400 weeks) asleep.",
+        "why": "Sleep isn't wasted downtime: during deep slow-wave and REM sleep, the brain flushes metabolic waste via the glymphatic system, prunes synapses, and consolidates memories.",
+        "perspective": "That leaves roughly 53 waking years (~2,770 weeks) to learn, work, eat, love, and explore — making sleep the single largest block in almost every human life.",
+        "matter": "Chronic sleep deprivation borrows wakefulness today at high interest in health, mood, and cognitive clarity.",
+        "source": "NIH National Institute of Neurological Disorders",
+        "sourceUrl": "https://www.ninds.nih.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Global longevity still varies by more than 30 years depending on birthplace — from ~54 years in countries facing severe poverty/conflict to ~85 years in Japan.",
+        "why": "Maternal healthcare, clean drinking water, infectious disease control, diet, road safety, and stable clinics create massive divergence in survival odds.",
+        "perspective": "Yet the gap has narrowed dramatically over the last 70 years: even lower-income regions today typically exceed the life expectancy of wealthy European nations in 1900.",
+        "matter": "Longevity isn't fixed destiny; proven basic healthcare policies rapidly close gaps.",
+        "source": "UNDP Human Development Report 2023–2024",
+        "sourceUrl": "https://hdr.undp.org/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "On a 90-year grid, roughly 470 weeks pass before you turn 9 — and by age 18 you may have already spent ~80–90% of the in-person time you'll ever share with your parents if you move away.",
+        "why": "Frequency of contact drops sharply once childhood ends: going from 365 days/year together to a few weeks a year compresses the remaining shared days dramatically.",
+        "perspective": "Notice this isn't a law — living closer or calling intentionally completely changes the curve.",
+        "matter": "Translating years into concrete visits makes relationships feel urgent in a gentle, constructive way.",
+        "source": "American Time Use Survey / Demographic Patterns",
+        "sourceUrl": "https://www.bls.gov/tus/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UN World Population Prospects 2024",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "label": "Our World in Data: Life Expectancy",
+        "url": "https://ourworldindata.org/life-expectancy"
+      },
+      {
+        "label": "UNDP Human Development Report",
+        "url": "https://hdr.undp.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "where-time-goes",
+        "why": "Zoom from the 4,000-week map down into a single 24-hour budget to see where those weeks actually go."
+      },
+      {
+        "slug": "birth-location",
+        "why": "Explore why birthplace shifts average life expectancy by up to three decades across the world."
+      },
+      {
+        "slug": "how-rare-are-you",
+        "why": "Out of ~117 billion humans ever born, see what makes your slice of weeks statistically extraordinary."
+      }
+    ]
+  },
+  "everyone-lived": {
+    "insights": [
+      {
+        "tag": "Scale",
+        "hook": "Global average fossil CO2 emissions sit around ~4.7 tonnes per person per year — yet a U.S. average (~13.8 t) is nearly seven times India's (~2.0 t).",
+        "why": "Per-capita footprints reflect energy grids, heating/cooling needs, car dependency, industrial consumption, and diet. Wealthier economies emit vastly more per person even when factories sit overseas.",
+        "perspective": "If all 8.2 billion people emitted 14 tonnes/yr, annual global emissions would leap from ~37.4 Gt to ~115 Gt — nearly tripling planetary warming pressure.",
+        "matter": "Global averages hide huge inequality: the highest-emitting 10% of people account for roughly half of global consumption emissions.",
+        "source": "Our World in Data / Global Carbon Budget (2023–2024)",
+        "sourceUrl": "https://ourworldindata.org/co2-emissions"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Personal 'carbon footprints' cannot solve climate change alone — because you can't personally choose whether your city's power grid burns coal or solar.",
+        "why": "Individual calculators measure lifestyle choices inside existing infrastructure. Even an austere zero-meat, no-car lifestyle still inherits emissions embedded in concrete roads, hospitals, shipping, and national electricity grids.",
+        "perspective": "Interestingly, the modern 'personal carbon footprint' calculator was heavily popularized in the mid-2000s by oil company marketing campaigns — shifting attention away from systemic fossil-fuel phaseouts.",
+        "matter": "Personal choices matter most when paired with civic pressure, clean-grid policies, transit design, and corporate accountability.",
+        "source": "IPCC AR6 WGIII / Our World in Data",
+        "sourceUrl": "https://www.ipcc.ch/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "What you eat often matters far more for emissions and land use than how far your food traveled ('food miles').",
+        "why": "Transport usually accounts for under 10% of food's greenhouse footprint (except air-freighted fresh berries/asparagus). Producing beef generates ~60–100 kg CO2e per kg of meat due to methane burps, feed crops, and deforestation, whereas peas or tofu emit ~1–3 kg.",
+        "perspective": "Even imported plant proteins almost always carry a much smaller climate and land footprint than locally raised beef.",
+        "matter": "Knowing where emissions actually come from prevents wasted effort on tiny levers while missing big ones.",
+        "source": "Poore & Nemecek, Science (2018) / OWID",
+        "sourceUrl": "https://ourworldindata.org/food-choice-vs-eating-local"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "An electric car charged on a solar/wind/hydro grid cuts lifecycle emissions by ~70–80% — but charged on 100% coal, its advantage shrinks dramatically.",
+        "why": "Electric motors convert ~85–90% of electrical energy into motion versus ~20–30% for gasoline engines, so EVs still use far less total energy. However, battery manufacturing and power-plant fuel mix govern the net result.",
+        "perspective": "Every year a country adds solar and wind to its grid, every electric vehicle already on the road becomes cleaner automatically — unlike a gas car, whose efficiency is locked at manufacture.",
+        "matter": "Electrification and grid decarbonization are twin gears that multiply each other.",
+        "source": "IEA Global EV Outlook / IPCC",
+        "sourceUrl": "https://www.iea.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Global population multiplied ~4× since 1900, while global material and energy use multiplied more than 12×.",
+        "why": "Rising living standards, concrete cities, fertilizer, refrigeration, and digital infrastructure boosted per-person resource demand far faster than headcount alone.",
+        "perspective": "Today, humanity extracts roughly 100 billion tonnes of raw materials (minerals, ores, fossil fuels, biomass) every year — ~12 tonnes per person.",
+        "matter": "Circular reuse, durable repairs, and clean energy decouple human wellbeing from raw extraction.",
+        "source": "UNEP Global Resources Outlook",
+        "sourceUrl": "https://www.unep.org/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "One transatlantic round-trip flight can emit ~1.5 to 2.5 tonnes of CO2e per passenger — roughly matching an entire year of total per-capita emissions in India.",
+        "why": "Jet engines burn kerosene at high altitude, where contrail cirrus clouds and nitrogen oxides add non-CO2 warming effects on top of direct carbon emissions.",
+        "perspective": "Globally, only a small minority (~10–20%) of people fly in a given year, yet aviation accounts for ~2.5% of CO2 (and ~3.5–4% of total climate forcing).",
+        "matter": "Acknowledging these proportions clarifies which lifestyle habits actually move the needle.",
+        "source": "Our World in Data: Aviation / Lee et al. (2021)",
+        "sourceUrl": "https://ourworldindata.org/carbon-footprint-flying"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Our World in Data: CO2 & Food",
+        "url": "https://ourworldindata.org/"
+      },
+      {
+        "label": "IPCC AR6 Mitigation",
+        "url": "https://www.ipcc.ch/"
+      },
+      {
+        "label": "UNEP Resources Outlook",
+        "url": "https://www.unep.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "your-carbon-budget",
+        "why": "Test specific dietary, transport, and flight changes against the remaining 1.5°C and 2.0°C global carbon budgets."
+      },
+      {
+        "slug": "what-if-earth-changed",
+        "why": "Watch what happens to ice sheets, oceans, and ecosystems when global footprints push CO2 higher."
+      },
+      {
+        "slug": "value-of-a-life",
+        "why": "See how agricultural land footprints affect Earth's remaining 4% wild mammalian biomass."
+      }
+    ]
+  },
+  "made-of": {
+    "insights": [
+      {
+        "tag": "Misconception",
+        "hook": "Bacteria do NOT outnumber your human cells 10 to 1 — revised 2016 measurements put the ratio near 1.3 to 1.",
+        "why": "A rough 1972 estimate guessed ~10¹⁴ bacteria against ~10¹³ human cells and became an unchallenged textbook cliché. In 2016, Sender, Fuchs, and Milo recalculated tissue volumes carefully: ~30 trillion human cells vs ~38 trillion bacterial cells.",
+        "perspective": "Because bacterial cells are tiny (~1,000× smaller in volume than average human cells), all 38 trillion bacteria in your body weigh only ~0.2 kilograms!",
+        "matter": "So evenly matched are the numbers that going to the bathroom temporarily shifts the balance so human cells outnumber bacteria.",
+        "source": "Sender, Fuchs & Milo, PLOS Biology (2016)",
+        "sourceUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "About 84% of all human cells in your body by count are tiny red blood cells — even though they contain no DNA.",
+        "why": "Red blood cells shed their nuclei during development to pack in maximum oxygen-carrying hemoglobin and squeeze through narrow capillaries. Out of ~30 trillion human cells, ~25 trillion are red blood cells!",
+        "perspective": "By *mass*, however, muscle cells and fat cells dominate because a single muscle fiber is enormous compared to a red blood cell.",
+        "matter": "Asking 'how many cells?' depends dramatically on whether you count by number, by mass, or by nucleated DNA-bearing cells.",
+        "source": "Sender et al., PLOS Biology (2016)",
+        "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "You are built from roughly 7 octillion (7 × 10²⁷) atoms — and almost every single one is empty space.",
+        "why": "An atom's nucleus is ~100,000 times smaller in diameter than its electron cloud. Electromagnetic fields between electron shells give matter its solidity, not hard packed spheres.",
+        "perspective": "If a hydrogen atom's proton were a marble at the center of a football stadium, its electron cloud would span the outer stands.",
+        "matter": "Chemistry — including every breath, heartbeat, and thought — happens purely in the outer electrical dance of electrons.",
+        "source": "NIST Atomic Reference Data",
+        "sourceUrl": "https://www.nist.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "If you uncoiled the DNA inside every nucleated cell of your body and laid it end-to-end, it would stretch roughly across the Solar System.",
+        "why": "Each diploid cell packs ~2 metres of DNA folded around histone proteins into a nucleus just 6 micrometres wide. Multiply 2 metres by trillions of nucleated cells (~3–5 trillion) and you get several billion kilometres.",
+        "perspective": "That's dozens of round trips between Earth and Pluto — all encoded in a four-letter chemical alphabet (A, T, C, G).",
+        "matter": "And yet 99.9% of that DNA sequence is identical between any two humans on Earth.",
+        "source": "NHGRI / NIH Genomics",
+        "sourceUrl": "https://www.genome.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Just four elements — oxygen (65%), carbon (18%), hydrogen (10%), and nitrogen (3%) — account for ~96% of your body weight.",
+        "why": "Oxygen and hydrogen dominate largely because adult human bodies are ~55–60% water (H2O), while carbon forms the versatile four-bond backbone of proteins, fats, carbohydrates, and DNA.",
+        "perspective": "The remaining 4% includes calcium in bones, phosphorus in ATP energy molecules, potassium, sulfur, sodium, iron in blood, and trace zinc, copper, and iodine.",
+        "matter": "Despite feeling solid and permanent, the atoms in your stomach lining, skin, and blood are continually recycled from food, water, and air.",
+        "source": "NIST / Human Body Composition",
+        "sourceUrl": "https://www.nist.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Your body's ~86 billion brain neurons communicate via roughly 100 trillion synapses — more connections than stars in a large galaxy.",
+        "why": "Each neuron branches into thousands of dendritic spines, firing electrochemical pulses using sodium and potassium ions across microscopic 20-nanometre gaps.",
+        "perspective": "Your brain represents only ~2% of body mass (~1.3–1.4 kg) yet consumes ~20% of your resting energy budget.",
+        "matter": "Memory and skill learning physically rewire these synaptic strengths every single day.",
+        "source": "Azevedo et al. / NIH BRAIN Initiative",
+        "sourceUrl": "https://braininitiative.nih.gov/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Your body burns through roughly your own body weight in ATP energy molecules every single day — by recycling each molecule hundreds of times.",
+        "why": "ATP (adenosine triphosphate) is cellular currency. You only hold ~50–100 grams of ATP at any moment, yet mitochondria recharge spent ADP back into ATP ~500–1,000 times daily.",
+        "perspective": "Even while reading this sentence quietly, your cells are regenerating tens of billions of ATP molecules per second.",
+        "matter": "Cyanide and suffocation kill within minutes precisely because halting mitochondrial ATP recycling starves every cell instantly.",
+        "source": "NCBI Molecular Cell Biology",
+        "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PLOS Biology (Sender et al., 2016)",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+      },
+      {
+        "label": "NIH Human Microbiome & Genomics",
+        "url": "https://www.genome.gov/"
+      },
+      {
+        "label": "NIST Physical Constants",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "scale-of-everything",
+        "why": "Compare an atom (10⁻¹⁰ m), a bacterium (10⁻⁶ m), and a human cell (10⁻⁵ m) on the cosmic size ladder."
+      },
+      {
+        "slug": "history-of-everything",
+        "why": "Trace how your carbon, oxygen, and iron atoms were cooked inside stars before Earth even existed."
+      },
+      {
+        "slug": "animal-kingdom",
+        "why": "See how the exact same cellular building blocks scale from a 2-gram shrew to a 150-tonne whale."
+      }
+    ]
+  },
+  "where-time": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Just 30 minutes a day compounds into 182.5 hours a year — equivalent to more than four and a half 40-hour workweeks.",
+        "why": "Because days feel short, half-hour habits seem trivial. Over 10 years, 30 minutes daily accumulates to 1,826 hours — enough to learn a language, gain deep mastery in a craft, or read ~350 books.",
+        "perspective": "Conversely, 2 hours of mindless scrolling daily adds up to ~730 hours/year — nearly an entire month of 24-hour days spent staring at a screen every year.",
+        "matter": "Small recurring daily allocations quietly become your entire long-term life.",
+        "source": "BLS American Time Use Survey",
+        "sourceUrl": "https://www.bls.gov/tus/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "A 24-hour budget is strictly zero-sum: adding an hour to any activity MUST take an hour away from somewhere else.",
+        "why": "Psychologists call this the 'planning fallacy of time': people plan new goals as if days expand to 26 hours, forgetting that every commitment carries an invisible opportunity cost.",
+        "perspective": "Survey data from the OECD and American Time Use Survey show adults spend ~8.5–9 hours sleeping, ~4–5 hours on paid/unpaid work averaged over 7 days, and ~4–5 hours on leisure.",
+        "matter": "Tracking where hours actually go reveals hidden leakage—especially fragmented transitions and passive screen time.",
+        "source": "OECD Time Use Database / BLS ATUS",
+        "sourceUrl": "https://www.oecd.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "A 45-minute one-way commute eats ~375 hours a year — nearly 9.4 full 40-hour workweeks spent just moving between places.",
+        "why": "Commute time rarely counts as 'work' on a payslip, yet it directly compresses sleep, exercise, cooking, and family time.",
+        "perspective": "Across a 35-year career, cutting a daily round-trip commute by 30 minutes frees up ~6,400 hours — almost 2.5 years of 8-hour days.",
+        "matter": "Urban transit, remote work flexibility, and walkable neighborhoods dramatically expand usable human life.",
+        "source": "BLS American Time Use Survey",
+        "sourceUrl": "https://www.bls.gov/tus/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Spending just 150 minutes a week (~21 minutes/day) on moderate-to-vigorous exercise accounts for 1.5% of your week — yet slashes all-cause mortality risk significantly.",
+        "why": "Physical activity triggers cardiovascular remodeling, insulin sensitivity, mitochondrial biogenesis, and brain-derived neurotrophic factor (BDNF) that protect every organ system.",
+        "perspective": "Few time investments offer a higher return: ~2% of your waking hours measurably improves energy and mood across the other 98%.",
+        "matter": "Seeing exercise as a tiny 2% slice removes the illusion that fitness requires hours every day.",
+        "source": "WHO Physical Activity Guidelines",
+        "sourceUrl": "https://www.who.int/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Across a 75-year life, you spend roughly 3 to 4 full years just eating and drinking — and ~25+ years sleeping.",
+        "why": "Routine biological maintenance consumes roughly 40% of total hours before work, study, hobbies, or travel even begin.",
+        "perspective": "Sharing meals rather than rushing alone turns biological fuel-intake into social connection and rest.",
+        "matter": "Time quality matters as much as time quantity: two activities can share the same hour when done mindfully.",
+        "source": "OECD Time Use Survey",
+        "sourceUrl": "https://www.oecd.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "National time-use surveys show people consistently overestimate how much they work and underestimate how much leisure they have.",
+        "why": "Stressful hours feel longer in memory, while fragmented 10-minute breaks between tasks don't register as restful leisure.",
+        "perspective": "Diary-based studies (where participants log every 15 minutes) reveal far more fragmented 'confetti time' than recall questionnaires capture.",
+        "matter": "Consolidating tiny scattered breaks into deliberate uninterrupted blocks makes days feel noticeably richer.",
+        "source": "American Time Use Survey / Robinson & Godbey",
+        "sourceUrl": "https://www.bls.gov/tus/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BLS American Time Use Survey",
+        "url": "https://www.bls.gov/tus/"
+      },
+      {
+        "label": "OECD Time Use Statistics",
+        "url": "https://www.oecd.org/"
+      },
+      {
+        "label": "WHO Health Guidelines",
+        "url": "https://www.who.int/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "life-in-weeks",
+        "why": "Step back from a single 24-hour slice to see all 4,000+ weeks of a lifetime laid out at once."
+      },
+      {
+        "slug": "one-second-on-earth",
+        "why": "Compounding 30 minutes a day over decades mirrors how tiny per-second global rates add up over a year."
+      },
+      {
+        "slug": "how-rare-are-you",
+        "why": "Explore the odds of arriving here in the first place — and why how you spend your hours is the real variable left."
+      }
+    ]
+  },
+  "birth-location": {
+    "insights": [
+      {
+        "tag": "Scale",
+        "hook": "Being born in one country rather than another can shift your statistical life expectancy at birth by more than 30 years — before you make a single choice.",
+        "why": "UNDP Human Development Report (2023–2024) baselines place Japan at ~84.7 years and Norway at ~83.3 years, compared with ~53–55 years in countries facing deep healthcare deficits and conflict.",
+        "perspective": "Similarly, mean years of formal schooling among adults averages ~13.9 years in the US and ~13.1 in Norway versus ~6.6 in India and ~7.2 in Nigeria.",
+        "matter": "Seeing birth lottery disparities encourages humility about personal success and empathy for structural barriers others face.",
+        "source": "UNDP Human Development Report 2023–2024",
+        "sourceUrl": "https://hdr.undp.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Country averages never describe an individual person — variation *within* a large nation can rival differences *between* nations.",
+        "why": "Averages blend wealthy urban neighborhoods with underserved rural regions. Inside India, Brazil, or the United States, state-by-state life expectancy and schooling span a decade or more.",
+        "perspective": "In the United States, county-level life expectancy varies by over 15–20 years depending on zip code, income, and healthcare access.",
+        "matter": "National indicators reveal macro context and infrastructure, never anyone's individual capability or worth.",
+        "source": "World Bank / UNDP",
+        "sourceUrl": "https://data.worldbank.org/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Roughly 65–68% of humanity now uses the internet — yet access ranges from ~99% in Norway to ~39–40% in Nigeria.",
+        "why": "Subsea fiber cables, 4G/5G towers, smartphone affordability, electricity reliability, and digital literacy create unequal gateways to knowledge.",
+        "perspective": "Even where internet users exceed 55–65% (such as India's massive mobile-first expansion), connection speed, data caps, and device quality still shape opportunity.",
+        "matter": "Universal, affordable connectivity is increasingly a prerequisite for education, remote work, and healthcare.",
+        "source": "World Bank / ITU (2022–2023 data)",
+        "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+      },
+      {
+        "tag": "Real World",
+        "hook": "A child born in South Asia or Sub-Saharan Africa today enters a world far more literate and longer-lived than Europe had a century ago.",
+        "why": "Global extreme poverty fell from over 35% of the world in 1990 to under 10% today, child mortality dropped by more than half since 1990, and primary schooling spread rapidly.",
+        "perspective": "Our World in Data notes global literacy climbed from ~12% in 1820 to over 87% today — one of the quietest triumphs in human history.",
+        "matter": "Progress is real and measurable, even while profound inequality remains.",
+        "source": "Our World in Data / UNESCO / World Bank",
+        "sourceUrl": "https://ourworldindata.org/global-education"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Where you are born shapes your 'default' carbon footprint almost as much as your personal habits.",
+        "why": "Heating a house in northern Europe, driving in sprawling North American suburbs, or living in dense Indian transit cities embeds dramatically different infrastructure baselines.",
+        "perspective": "Average income (GDP per capita PPP) differs by more than 10–15× across countries in this explorer, driving vast differences in energy and material access.",
+        "matter": "Global climate fairness requires rich nations to decarbonize rapidly while helping developing regions leapfrog directly to clean energy.",
+        "source": "World Bank / Global Carbon Project",
+        "sourceUrl": "https://data.worldbank.org/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Why did economic and health indicators diverge so sharply across continents over the last 300 years?",
+        "why": "Historians and economists point to interacting causes: geography and navigable coastlines, timing of industrialization, colonial extraction legacies, public health institutions, and educational investment.",
+        "perspective": "Rapid transformations in countries like South Korea, Japan, and Singapore show that policy, education, and public health can transform outcomes within two generations.",
+        "matter": "Geography influences starting conditions, not permanent limits.",
+        "source": "UNDP / World Bank Development Research",
+        "sourceUrl": "https://hdr.undp.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNDP Human Development Report 2023–2024",
+        "url": "https://hdr.undp.org/"
+      },
+      {
+        "label": "World Bank Open Data (ITU & WDI)",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "label": "Our World in Data",
+        "url": "https://ourworldindata.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "how-rare-are-you",
+        "why": "Combine birthplace probabilities with personal traits — and see why birthplace correlates with almost everything else."
+      },
+      {
+        "slug": "counter-of-life",
+        "why": "Explore where today's 8.2 billion people live and how Asia and Africa drive 21st-century demographics."
+      },
+      {
+        "slug": "life-in-weeks",
+        "why": "Compare how differences in national life expectancy reshape the 52-week-per-year grid."
+      }
+    ]
+  },
+  "scale-everything": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "A logarithmic slider moves in equal steps — yet each single step multiplies size by 10×, compressing 36 orders of magnitude onto one screen.",
+        "why": "If you drew a proton (10⁻¹⁵ m) and the Milky Way (10²¹ m) on a *linear* ruler where 1 pixel equaled a proton, the Milky Way would require a screen wider than the observable universe.",
+        "perspective": "Base-10 logarithms count zeros: going from 10⁰ m (1 m) to 10⁶ m (1,000 km) crosses six orders of magnitude — the same logarithmic distance as going from 1 m down to 10⁻⁶ m (a bacterium).",
+        "matter": "Logarithmic scales power earthquake magnitudes (Richter), sound decibels, and chemical pH because nature spans gigantic ranges.",
+        "source": "NIST SI Units Guide",
+        "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      },
+      {
+        "tag": "Scale",
+        "hook": "A human sits almost geometrically halfway in logarithmic scale between an atom and a star — or between a proton and the observable universe.",
+        "why": "Compare $10^{-15}$ m (proton) and $10^{26}$ m (observable universe ~8.8×10²⁶ m): the logarithmic midpoint is around $10^{5}$–$10^{6}$ m, while between an atom ($10^{-10}$ m) and Earth ($1.27 \\times 10^7$ m) the midpoint is around $10^{-1.5}$ m (~3 cm, a walnut!).",
+        "perspective": "Going from a human (~1.7 m) down to an atom (~10⁻¹⁰ m) is ~10 billion times smaller — roughly the same scale factor as going from a human up to the Sun's orbit!",
+        "matter": "Human-scale physics lives in the rare balanced zone where gravity, electromagnetism, and thermal motion all compete visibly.",
+        "source": "NASA Scale / NIST",
+        "sourceUrl": "https://science.nasa.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "A typical virus (~100 nm) is as small compared to you as you are compared to Mount Everest — and yet a proton is 100 million times smaller than the virus.",
+        "why": "Microscopic life still contains tens of millions of atoms arranged into protein shells and RNA/DNA coils. True subatomic particles sit way below chemistry.",
+        "perspective": "A human red blood cell (~7–8 micrometres) is ~75 times wider than a coronavirus (~100 nanometres), which is ~1,000 times wider than a carbon atom.",
+        "matter": "Visualizing nested microscopic layers clarifies why optical microscopes hit a physics wall around 200 nanometres (half the wavelength of visible light) and require electron beams to see viruses.",
+        "source": "NIST / NIH Microscopy",
+        "sourceUrl": "https://www.nist.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Different forces rule different scales: surface tension traps insects, electromagnetism binds molecules, and gravity shapes galaxies.",
+        "why": "Gravity is ridiculously weak compared to electromagnetism — a tiny fridge magnet beats the gravitational pull of the entire planet Earth on a paperclip! Gravity only dominates at planetary and cosmic scales because positive and negative electric charges cancel out at large distances.",
+        "perspective": "At 10⁻¹⁵ m inside a proton, the strong nuclear force holds quarks together roughly 10³⁸ times stronger than gravity.",
+        "matter": "Changing scale literally changes which laws of physics dictate how the world behaves.",
+        "source": "CERN / NIST Fundamental Constants",
+        "sourceUrl": "https://home.cern/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Modern computer chips carve transistors around 3–5 nanometres wide — only ~15 to 25 silicon atoms across.",
+        "why": "At that tiny scale, electrons can literally 'quantum tunnel' straight through insulating barriers, forcing engineers to redesign chip physics in 3D.",
+        "perspective": "A single human hair (~70,000 nm wide) is roughly 15,000 times wider than the smallest transistor gates inside your phone.",
+        "matter": "Nanotechnology operates at the boundary where bulk engineering meets quantum mechanics.",
+        "source": "NIST Nanoscale Science",
+        "sourceUrl": "https://www.nist.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Even the largest galaxy superclusters (~10²⁴ m) form a vast cosmic web with empty voids spanning hundreds of millions of light-years.",
+        "why": "Tiny quantum density ripples in the first fraction of a second after the Big Bang were stretched by cosmic expansion and amplified by dark matter's gravity into filaments of galaxies.",
+        "perspective": "The Milky Way is part of the Laniakea Supercluster, spanning ~520 million light-years (~5×10²⁴ m) across.",
+        "matter": "Zooming to the largest scales reveals structure built from the smallest subatomic quantum fluctuations at the dawn of time.",
+        "source": "NASA / Tully et al. (Laniakea)",
+        "sourceUrl": "https://science.nasa.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST SI Units & Nanoscale",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      },
+      {
+        "label": "NASA Universe & Scale",
+        "url": "https://science.nasa.gov/"
+      },
+      {
+        "label": "CERN Physics",
+        "url": "https://home.cern/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "earth-in-perspective",
+        "why": "Explore the cosmic end of this ruler in detail — from human height out to 93 billion light-years."
+      },
+      {
+        "slug": "you-are-made-of",
+        "why": "Zoom into the microscopic rungs (atoms, DNA, cells) inside your own body."
+      },
+      {
+        "slug": "human-sized-animals",
+        "why": "Discover why biology breaks down when you try to slide an animal across orders of magnitude."
+      }
+    ]
+  },
+  "how-much": {
+    "insights": [
+      {
+        "tag": "Perspective",
+        "hook": "1 million seconds is 11.6 days. 1 billion seconds is 31.7 years. 1 trillion seconds is 31,688 years — older than cave paintings in Lascaux.",
+        "why": "Because 'million', 'billion', and 'trillion' rhyme and differ by one letter, our brains file them together as 'very big'. Yet each step multiplies by 1,000×.",
+        "perspective": "If you earned $1 every single second without spending a cent, you would become a millionaire in under two weeks — and a billionaire only after three decades!",
+        "matter": "Translating large budgets, emissions, or populations into time reveals differences that raw digits hide.",
+        "source": "NIST Time Units",
+        "sourceUrl": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "If a billionaire spends $10 million, their wealth barely shifts — it is equivalent to someone with $1,000 spending $10.",
+        "why": "Human intuition uses logarithmic perception (Weber-Fechner law): adding $1,000 feels huge to a household, whereas $1 billion is 1,000 separate millions stacked together.",
+        "perspective": "Stacking 1 million $1 bills reaches ~110 metres (a 30-story building); stacking 1 billion $1 bills reaches ~110 kilometres — past the edge of space!",
+        "matter": "Seeing the 1,000× jump physically makes public policy numbers (millions vs billions vs trillions) genuinely intuitive.",
+        "source": "U.S. Bureau of Engraving / Math Communication",
+        "sourceUrl": "https://www.nist.gov/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "One Olympic swimming pool holds ~2.5 million litres of water (50 m × 25 m × 2 m) — yet Earth's oceans hold ~1.33 billion cubic kilometres (~530 trillion pools).",
+        "why": "Cubic units grow by 1,000,000,000× for every 1,000× linear jump! A single cubic kilometre equals 1 trillion litres (400,000 Olympic pools).",
+        "perspective": "All freshwater rivers and lakes on Earth represent a tiny droplet compared to the oceans — under 0.01% of Earth's total water.",
+        "matter": "Volume intuition fails easily because length-to-volume scales cubically.",
+        "source": "USGS Water Science School / World Aquatics",
+        "sourceUrl": "https://www.usgs.gov/special-topics/water-science-school"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "A single teaspoon of neutron star matter would weigh roughly 1 to 4 billion tonnes on Earth — comparable to Mount Everest packed into a sugar cube.",
+        "why": "When a massive star collapses in a supernova, gravity crushes electrons and protons together into tightly packed neutrons, eliminating nearly all atomic empty space.",
+        "perspective": "An entire neutron star packs ~1.4 to 2 times the Sun's mass into a sphere just ~20 kilometres wide — the size of a city.",
+        "matter": "Extreme density comparisons show just how mostly-empty ordinary atoms are.",
+        "source": "NASA Astrophysics: Neutron Stars",
+        "sourceUrl": "https://science.nasa.gov/astrophysics/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Humanity's annual ~37.4 billion tonnes of fossil CO2 equals roughly 4.5 tonnes per person — or the weight of ~250 million blue whales.",
+        "why": "Because CO2 is an invisible gas, we rarely picture its mass. Yet burning 1 litre of petrol (~0.75 kg) combines carbon with atmospheric oxygen to produce ~2.3 kg of CO2 gas!",
+        "perspective": "Every full 50-litre car fuel tank literally puts ~115 kg of invisible CO2 gas into the sky — heavier than the fuel tank itself.",
+        "matter": "Visualizing gases by mass makes industrial and atmospheric flows concrete.",
+        "source": "Global Carbon Budget 2024 / EPA",
+        "sourceUrl": "https://globalcarbonbudget.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "In English today, 'billion' means 10⁹ (1,000 million), though historically Britain used 'billion' for 10¹² (a million million) until the 1970s.",
+        "why": "The short scale (powers of 1,000 after a thousand: million, billion, trillion) won out in global science and English finance, while many European languages still use 'milliard' for 10⁹ and 'billion' for 10¹².",
+        "perspective": "Confusing short-scale and long-scale billions creates a 1,000× error when translating older texts or multilingual statistics.",
+        "matter": "Scientific notation ($10^9$ vs $10^{12}$) removes ambiguity completely across languages.",
+        "source": "NIST / Oxford English Dictionary",
+        "sourceUrl": "https://www.nist.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST Metric & SI Guide",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      },
+      {
+        "label": "USGS Water Science School",
+        "url": "https://www.usgs.gov/special-topics/water-science-school"
+      },
+      {
+        "label": "NASA Astrophysics",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "guess-the-number",
+        "why": "Test whether your brain can actually estimate these giant quantities before seeing the answers."
+      },
+      {
+        "slug": "one-second-on-earth",
+        "why": "Watch how millions of seconds turn modest global rates into staggering annual numbers."
+      },
+      {
+        "slug": "scale-of-everything",
+        "why": "Pair quantity intuition with physical length scales across 36 powers of ten."
+      }
+    ]
+  },
+  "guess-number": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Fermi estimation — breaking a weird giant question into reasonable pieces — often lands within a factor of 2–3 of reality without looking anything up.",
+        "why": "Physicist Enrico Fermi famously estimated the Trinity atomic blast yield by dropping scraps of paper, and estimated piano tuners in Chicago by multiplying population × households × piano rate. Errors partially cancel out!",
+        "perspective": "Estimating orders of magnitude (e.g., 100 billion vs 10 billion stars) is far more meaningful in science than memorizing exact digits.",
+        "matter": "Estimation catches orders-of-magnitude blunders in engineering, budgets, journalism, and medical dosing before they cause harm.",
+        "source": "NASA / Science Education Fermi Problems",
+        "sourceUrl": "https://science.nasa.gov/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Most people guess Earth's deepest ocean trench (~10.9 km) is shallower than Mount Everest (~8.85 km) — or way deeper like 50 km.",
+        "why": "Because oceans cover 71% of Earth, we underestimate how thin the crust and oceans are relative to Earth's 6,371 km radius. The Challenger Deep (~10,935 m) would swallow Everest with over 2 km of water still above its peak.",
+        "perspective": "Yet 11 km is still less than a 15-minute drive horizontally — showing how remarkably shallow even the deepest abyss is compared to Earth's width.",
+        "matter": "Comparing unfamiliar vertical depths against familiar horizontal distances builds instant intuition.",
+        "source": "NOAA Ocean Exploration",
+        "sourceUrl": "https://oceanexplorer.noaa.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "The Milky Way's star count (~100 to 400 billion) isn't known precisely — astronomers must estimate it from light and gravity.",
+        "why": "Thick cosmic dust hides billions of faint red dwarfs behind the galactic core, so we cannot count every star individually. Instead, astronomers weigh the galaxy via star orbits and model stellar mass distributions.",
+        "perspective": "That means '100 billion stars' is a serious scientific range, not a census headcount like a town population.",
+        "matter": "Good scientific numbers always travel with their uncertainty.",
+        "source": "ESA Gaia / NASA",
+        "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Gaia"
+      },
+      {
+        "tag": "Scale",
+        "hook": "Earth travels around the Sun at ~107,000 km/h (~29.8 km/s) — over 30 times faster than a rifle bullet, yet we feel zero motion.",
+        "why": "Our inner ear detects *acceleration* (changes in speed or direction), not steady velocity. Earth's orbit curves so gently across 940 million km a year that centripetal acceleration is imperceptible.",
+        "perspective": "In the 60 seconds you spend answering two questions here, Earth carries you nearly 1,800 kilometres through space.",
+        "matter": "Galileo and Einstein used this exact relativity of uniform motion to rebuild physics.",
+        "source": "NASA Earth Fact Sheet",
+        "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+      },
+      {
+        "tag": "Real World",
+        "hook": "A single large cumulus cloud overhead isn't weightless fluff — it typically weighs ~500 tonnes, roughly as much as 100 elephants.",
+        "why": "Even though water droplets are scattered sparsely (~0.5 grams per cubic metre), a puffy white cloud spans ~1 km × 1 km × 1 km (a billion cubic metres!).",
+        "perspective": "Clouds stay aloft because microscopic droplets fall slower than rising warm updrafts lift them.",
+        "matter": "Multiplying tiny densities by huge volumes explains storms, atmospheric rivers, and why hurricanes carry trillions of litres.",
+        "source": "NOAA / USGS Water Cycle",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Research shows that groups of independent estimators often average out closer to the true number than almost any single guesser ('wisdom of crowds').",
+        "why": "When guesses are independent, random overestimates and underestimates cancel out, leaving the underlying signal — provided people aren't anchored by seeing someone else's guess first.",
+        "perspective": "Making your own guess *before* looking up an answer activates curiosity and doubles how well you remember the real figure afterward.",
+        "matter": "Guessing first is one of the best cognitive tools for active learning.",
+        "source": "Galton (1907) / Cognitive Science",
+        "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Planetary Fact Sheets",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+      },
+      {
+        "label": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/"
+      },
+      {
+        "label": "USGS",
+        "url": "https://www.usgs.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "how-much-is-that",
+        "why": "If million, billion, and trillion blurred together during your guesses, translate them into days and years."
+      },
+      {
+        "slug": "probability-machine",
+        "why": "Explore why human intuition systematically misjudges probabilities as well as magnitudes."
+      },
+      {
+        "slug": "earth-in-perspective",
+        "why": "See the astronomical distances from your guesses mapped visually from a person to the cosmos."
+      }
+    ]
+  },
+  "what-if": {
+    "insights": [
+      {
+        "tag": "Misconception",
+        "hook": "If the Moon vanished tomorrow, tides wouldn't disappear completely — the Sun still drives roughly one-third of Earth's tidal pull.",
+        "why": "Tidal force drops with the cube of distance. Even though the Sun is 27 million times more massive than the Moon, it is 390 times farther away, giving the Moon ~2.2× stronger tidal pull than the Sun.",
+        "perspective": "Without the Moon, spring and neap tides would vanish, coastal intertidal ecosystems would shrink, and Earth's axial tilt (~23.4°) could wobble chaotically over millions of years — destabilizing long-term seasons.",
+        "matter": "Separating immediate orbital effects (dimmer nights, weaker tides) from multi-million-year axial drift shows how physics timescales work.",
+        "source": "NASA Moon & Tides / Laskar et al.",
+        "sourceUrl": "https://science.nasa.gov/moon/"
+      },
+      {
+        "tag": "Science",
+        "hook": "If Earth suddenly stopped spinning while its atmosphere and oceans kept moving, supersonic winds (~1,670 km/h at the equator) would scour the continents.",
+        "why": "By Newton's first law (inertia), air, water, and everything not anchored to bedrock would continue moving eastward at Earth's equatorial rotational speed (~465 m/s).",
+        "perspective": "Meanwhile, Earth's slight equatorial bulge (~21 km taller radius at the equator than the poles from spin) would relax: oceans would migrate toward the poles, forming two giant polar seas and a single equatorial supercontinent!",
+        "matter": "Notice the distinction: a sudden stop is physically impossible without colossal energy, whereas gradual tidal slowing happens naturally (~1.7 ms per century).",
+        "source": "NASA Earth Science / Physics",
+        "sourceUrl": "https://science.nasa.gov/earth/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "If the Sun suddenly turned into a black hole of the exact same mass, Earth's orbit wouldn't change at all — we wouldn't get 'sucked in'.",
+        "why": "Gravity at a distance depends purely on mass and distance ($GMm/r^2$), not on whether that mass shines or is compressed into a 6-km black hole.",
+        "perspective": "However, sunlight would vanish in 8 minutes 20 seconds: photosynthesis would halt, global surface temperatures would plunge below 0°C within weeks, and oceans would freeze over on top within years while deep hydrothermal vents kept glowing.",
+        "matter": "Separating gravity from light overturns one of pop-culture's most common myths about black holes.",
+        "source": "NASA Astrophysics",
+        "sourceUrl": "https://science.nasa.gov/universe/black-holes/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "If all terrestrial ice sheets and glaciers melted, global sea level would rise ~65–66 metres — reshaping every coastline on Earth.",
+        "why": "Antarctica stores ~58 m of sea-level equivalent, Greenland ~7.4 m, and mountain glaciers ~0.3–0.4 m. Thermal expansion of warming ocean water would add several more metres.",
+        "perspective": "Even at extreme warming rates, melting all of Antarctica would take millennia — meaning coastlines evolve over centuries, not a Hollywood weekend.",
+        "matter": "Knowing both the ceiling (~66 m) and the timescale (centuries to millennia) keeps climate literacy grounded in physics.",
+        "source": "USGS / NASA Ice Sheets",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Doubling atmospheric oxygen to ~42% wouldn't create giant super-humans — it would turn every forest lightning strike into an unstoppable firestorm.",
+        "why": "Fire reaction rates climb sharply with oxygen concentration. Above ~25–30% O2, even damp green vegetation burns fiercely, and wildfires leave massive charcoal beds (as seen in Carboniferous rocks at ~30–35% O2).",
+        "perspective": "Earth's 21% oxygen is a delicate evolutionary sweet spot: high enough for complex active animals, low enough that forests don't explode.",
+        "matter": "Thought experiments reveal how tightly coupled Earth's geology, atmosphere, and life really are.",
+        "source": "NASA / Earth System Science",
+        "sourceUrl": "https://science.nasa.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Good scientific 'what-if' reasoning always divides answers into three tiers: conservation laws (certain), physical models (probable), and cascading ecosystems (speculative).",
+        "why": "Orbital mechanics and thermodynamics obey exact equations; biology and society branch into millions of contingent feedbacks.",
+        "perspective": "Physicists use impossible thought experiments (like Einstein chasing a light beam) to isolate which hidden assumption actually holds reality together.",
+        "matter": "Learning to ask 'what is physically forced vs what is speculative?' builds sharp scientific judgment.",
+        "source": "NASA Science / Scientific Method",
+        "sourceUrl": "https://science.nasa.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science",
+        "url": "https://science.nasa.gov/"
+      },
+      {
+        "label": "USGS Ice & Sea Level",
+        "url": "https://www.usgs.gov/"
+      },
+      {
+        "label": "NOAA",
+        "url": "https://www.noaa.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "the-last-human",
+        "why": "Take the 'what if humans disappeared?' scenario and trace it step-by-step from year 1 to year 100,000."
+      },
+      {
+        "slug": "what-if-earth-changed",
+        "why": "Explore realistic planetary changes happening right now through CO2, ice-albedo, and ocean feedback loops."
+      },
+      {
+        "slug": "earths-biggest-mysteries",
+        "why": "See where real scientific frontiers replace thought experiments with active unsolved questions."
+      }
+    ]
+  },
+  "infinite-playground": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "The entire infinitely detailed Mandelbrot set emerges from a single 5-character rule: $z_{n+1} = z_n^2 + c$.",
+        "why": "For every point $c$ on the 2D complex plane, you start at $z=0$ and repeat $z^2 + c$. Points that stay bounded inside radius 2 are inside the black Mandelbrot set; points that escape to infinity are colored by how fast they flee.",
+        "perspective": "No matter how deeply you zoom along its boundary — a million times, a trillion times — new spirals, filaments, and miniature 'baby Mandelbrots' keep appearing forever.",
+        "matter": "Fractals prove that infinite visual complexity does not require complicated instructions.",
+        "source": "NRICH Mathematics: Fractals",
+        "sourceUrl": "https://nrich.maths.org/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Conway's Game of Life has zero players and only four tiny neighbor rules — yet it is 'Turing complete', meaning you can build a working computer inside it.",
+        "why": "Each grid cell lives or dies based purely on how many of its 8 neighbors are alive: die of loneliness (<2), survive (2–3), die of overcrowding (>3), or birth (exactly 3).",
+        "perspective": "From those local rules emerge traveling 'gliders', oscillating beacons, glider guns, and even simulated CPUs running Conway's Life inside Conway's Life!",
+        "matter": "It is science's purest demonstration of *emergence*: lifelike global behavior arising from mindless local interactions.",
+        "source": "ConwayLife Wiki / Martin Gardner (1970)",
+        "sourceUrl": "https://conwaylife.com/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Chaos is NOT randomness — chaotic systems like weather and the Hénon attractor are 100% deterministic yet impossible to predict far ahead.",
+        "why": "In deterministic chaos, changing the starting number by 0.000001 doubles the error again and again exponentially ('sensitivity to initial conditions' or the butterfly effect).",
+        "perspective": "Yet when you plot thousands of steps of the Hénon map, instead of filling the page uniformly, points trace an intricate folded geometric ribbon called a 'strange attractor'.",
+        "matter": "Chaos explains why we can forecast next Tuesday's weather accurately, describe climate statistics decades out, yet never predict rain on a specific afternoon two months away.",
+        "source": "Lorenz (1963) / Chaos Theory",
+        "sourceUrl": "https://nrich.maths.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Real lungs, river deltas, ferns, lightning bolts, and coastlines are approximate fractals — because nature reuses simple branching rules.",
+        "why": "Human DNA cannot store a separate coordinate for every single capillary in your body. Instead, genetic rules encode 'grow, split, shrink slightly, repeat' — efficiently filling 3D space and maximizing surface area.",
+        "perspective": "Your lungs pack roughly 70–100 square metres of gas-exchange surface area — half a tennis court — inside your ribcage using ~23 generations of fractal airway branching.",
+        "matter": "Fractal geometry bridges pure mathematics and living anatomy.",
+        "source": "Mandelbrot (1982) / Pulmonary Biology",
+        "sourceUrl": "https://www.ncbi.nlm.nih.gov/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Adding just three random dice together turns flat uniform randomness into a classic bell curve (Central Limit Theorem).",
+        "why": "There is only one way to roll a 3 (1+1+1) or 18 (6+6+6), whereas dozens of combinations add up to 10 or 11. Independent random errors naturally cancel toward the middle.",
+        "perspective": "Notice how quickly order emerges: even summing just 3–6 independent random numbers already builds a recognizable bell shape.",
+        "matter": "This explains why human heights, measurement errors, and molecular speeds all follow Gaussian distributions.",
+        "source": "NRICH / Khan Academy Probability",
+        "sourceUrl": "https://www.khanacademy.org/math/statistics-probability"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Zooming infinitely on a screen eventually hits floating-point limits — mathematical infinity exists in exact symbols, not 64-bit hardware.",
+        "why": "Standard JavaScript numbers carry ~15–17 decimal digits of precision (IEEE 754 double precision). Zoom deeper than ~10¹³× and neighboring pixels round to identical coordinates.",
+        "perspective": "True deep Mandelbrot explorers use arbitrary-precision arithmetic and perturbation math to zoom past 10¹⁰⁰⁰×.",
+        "matter": "Exploring mathematical toys teaches both pure math and how finite computers approximate infinite ideas.",
+        "source": "IEEE 754 / Mathematical Computing",
+        "sourceUrl": "https://nrich.maths.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NRICH Mathematics",
+        "url": "https://nrich.maths.org/"
+      },
+      {
+        "label": "ConwayLife Wiki",
+        "url": "https://conwaylife.com/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "probability-machine",
+        "why": "Explore how randomness and the Central Limit Theorem behave across thousands of independent trials."
+      },
+      {
+        "slug": "evolution-playground",
+        "why": "See another example of simple local rules (mutation + selection) generating complex adaptive structure."
+      },
+      {
+        "slug": "earths-biggest-mysteries",
+        "why": "Ask one of science's deepest questions: how did non-living chemistry cross into self-replicating life?"
+      }
+    ]
+  },
+  "last-human": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Cities wouldn't sit cleanly empty like museum dioramas — within weeks, failed sump pumps flood underground subways and frost wedges open asphalt.",
+        "why": "Modern cities depend on invisible daily maintenance: New York's subways pump out tens of millions of litres of groundwater every day. Once electricity halts, water fills tunnels, softens foundations, and freezes in winter cracks.",
+        "perspective": "Plant roots follow tiny cracks within months, prying pavements apart through turgor pressure and freeze-thaw cycles.",
+        "matter": "Civilization isn't a finished monument; it is an active dynamic balance maintained continuously against water, gravity, and biology.",
+        "source": "USGS / Ecological Succession (NPS)",
+        "sourceUrl": "https://www.nps.gov/subjects/ecology/ecological-succession.htm"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Most glass skyscrapers and steel suspension bridges would fail within 100 to 300 years — while ancient stone pyramids and concrete dams last millennia.",
+        "why": "Steel skyscrapers rely on protective paint and climate control; once broken windows let rain reach structural steel, rust expands ~6× in volume and pries joints apart. Dry stone and massive Roman/modern concrete resist corrosion far longer.",
+        "perspective": "Hoover Dam's thick concrete arch could stand recognizable for thousands of years after glass-and-steel downtowns have collapsed into forested mounds.",
+        "matter": "Durability depends on material chemistry and moisture exposure, not how 'modern' a structure looks.",
+        "source": "Materials Engineering / Alan Weisman (The World Without Us)",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "After ~100,000 years, almost every surface city would be buried — yet human civilization would leave an unmistakable geological layer in rocks for millions of years.",
+        "why": "Geologists studying future strata would find a sharp global spike in plastics (microplastics), aluminum alloys, concrete carbonates, soot, artificial radioisotopes, and domestic chicken/cow bones.",
+        "perspective": "Even Earth's atmospheric CO2 and ocean warming pulse from fossil fuels would linger in marine carbonate chemistry for ~10,000–100,000 years.",
+        "matter": "Humans are now a planetary geological force, regardless of how long our buildings stand.",
+        "source": "USGS / Anthropocene Working Group",
+        "sourceUrl": "https://www.usgs.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "The Chernobyl Exclusion Zone offers a real-world laboratory: when people left in 1986, forests reclaimed towns and wolves, lynx, bison, and wild horses returned.",
+        "why": "Even with elevated radiation around the reactor, removing constant human hunting, traffic, and farming allowed large mammals to thrive in abandoned villages and birch forests growing through apartment blocks.",
+        "perspective": "Camera-trap surveys recorded thriving gray wolf densities comparable to pristine protected reserves — showing how fast wildlife rebounds when space is yielded.",
+        "matter": "Nature doesn't need perfection to recover; often simply giving habitats room and stopping pressure unlocks rapid resilience.",
+        "source": "UNSCEAR / Current Biology Chernobyl Surveys",
+        "sourceUrl": "https://www.unep.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Removing humans wouldn't restore the exact ecosystems of 10,000 years ago — non-native invasive plants and changed climates would create 'novel ecosystems'.",
+        "why": "Humans moved thousands of species across continents (rats, starlings, kudzu, eucalyptus, feral cats, domestic pigs). Without human weeding or grazing, hardy colonizers would mix with natives into brand-new ecological communities.",
+        "perspective": "Likewise, specialized farm animals bred for high milk/meat yields would struggle, while adaptable pigs, goats, and feral dogs would rapidly revert toward wild forms.",
+        "matter": "Post-human succession is forward-moving evolution, not rewinding a videotape.",
+        "source": "NPS Ecological Succession",
+        "sourceUrl": "https://www.nps.gov/subjects/ecology/ecological-succession.htm"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Speculative long-term timelines blend known physics (rust rates, concrete carbonation) with broad uncertainty about climate and fire regimes.",
+        "why": "A wooden house in humid tropical rainforest decays in ~15–25 years via termites and fungi, whereas stone or bronze artifacts in arid deserts survive for thousands of years.",
+        "perspective": "Climate, moisture, and local soil chemistry dictate every ruin's clock.",
+        "matter": "Distinguishing established material decay rates from ecological speculation keeps thought experiments scientifically honest.",
+        "source": "USGS / Conservation & Materials Science",
+        "sourceUrl": "https://www.usgs.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NPS Ecological Succession",
+        "url": "https://www.nps.gov/subjects/ecology/ecological-succession.htm"
+      },
+      {
+        "label": "USGS",
+        "url": "https://www.usgs.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "a-day-without-humans",
+        "why": "Zoom into the first 24 hours, 7 days, and 1 year — before decay hits concrete and steel."
+      },
+      {
+        "slug": "what-if",
+        "why": "Compare human disappearance against cosmic thought experiments like losing the Moon."
+      },
+      {
+        "slug": "history-of-everything",
+        "why": "Place a 100,000-year geological layer inside Earth's 4.54-billion-year story."
+      }
+    ]
+  },
+  "build-ecosystem": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Roughly only ~10% of the energy at one food-web level passes up to the next — explaining why lions are always rare compared to grass.",
+        "why": "Lindeman's '10% law' reflects thermodynamics: plants capture ~1–2% of sunlight, herbivores burn ~90% of plant calories just breathing, moving, and losing heat, leaving ~10% stored in tissue for predators.",
+        "perspective": "To support 1 kg of apex carnivore biomass, an ecosystem typically needs ~10 kg of herbivores and ~100 kg of plants.",
+        "matter": "This pyramid of energy explains why food chains rarely exceed 4 or 5 trophic levels and why large predators are the first to vanish when habitats shrink.",
+        "source": "NPS Ecology / Lindeman (1942)",
+        "sourceUrl": "https://www.nps.gov/subjects/ecology/index.htm"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Decomposers (fungi, bacteria, beetles, worms) aren't just 'cleanup crew' — without them, plants starve and ecosystems choke on their own dead litter.",
+        "why": "Energy flows one way (Sun → plants → animals → heat), whereas *matter* (nitrogen, phosphorus, potassium, carbon) is finite and must be recycled continuously from dead tissue back into soil.",
+        "perspective": "Over 90% of forest plant biomass eventually passes through decomposers rather than being eaten live by herbivores.",
+        "matter": "Healthy soils teem with fungal mycorrhizal networks that literally trade phosphorus and water with tree roots in exchange for sugars.",
+        "source": "USGS Soil & Ecosystem Science",
+        "sourceUrl": "https://www.usgs.gov/ecosystems"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "An ecosystem with high species diversity is usually more resilient to shocks — not because every species is stronger, but because of 'ecological insurance'.",
+        "why": "If a drought kills one grass species, another drought-tolerant grass fills the gap, keeping soil anchored and herbivores fed ('portfolio effect', just like diversifying investments).",
+        "perspective": "Monoculture crops or single-species plantations collapse far more violently when one pest or heatwave arrives.",
+        "matter": "Biodiversity isn't decorative — it is the shock absorber of the living world.",
+        "source": "Tilman et al. / Nature Ecology",
+        "sourceUrl": "https://www.usgs.gov/ecosystems"
+      },
+      {
+        "tag": "Science",
+        "hook": "Adding a predator can actually make *plants* healthier (the 'green world hypothesis').",
+        "why": "Hairston, Smith, and Slobodkin proposed in 1960 that Earth stays lush and green despite hungry herbivores largely because predators and parasites keep herbivore populations suppressed below plant-stripping levels.",
+        "perspective": "Remove predators from islands or fenced parks, and deer or goats quickly chew saplings down to bare dirt.",
+        "matter": "Plants, herbivores, and carnivores exist in a three-way balancing act.",
+        "source": "NPS / USGS Ecology",
+        "sourceUrl": "https://www.nps.gov/subjects/ecology/index.htm"
+      },
+      {
+        "tag": "Real World",
+        "hook": "In the open ocean, the biomass pyramid is sometimes inverted: tiny microscopic phytoplankton weigh *less* at any instant than the zooplankton eating them!",
+        "why": "Because phytoplankton divide and reproduce every 1–2 days while larger zooplankton live weeks or months, a small standing crop of fast-multiplying algae generates huge energy turnover.",
+        "perspective": "Marine phytoplankton account for roughly half of all photosynthesis on Earth — producing around half the oxygen you breathe.",
+        "matter": "Counting standing biomass without measuring turnover speed can trick observers in aquatic food webs.",
+        "source": "NASA Earth Observatory: Phytoplankton",
+        "sourceUrl": "https://earthobservatory.nasa.gov/features/Phytoplankton"
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Park Service Ecology",
+        "url": "https://www.nps.gov/subjects/ecology/index.htm"
+      },
+      {
+        "label": "USGS Ecosystems",
+        "url": "https://www.usgs.gov/ecosystems"
+      },
+      {
+        "label": "NASA Earth Observatory",
+        "url": "https://earthobservatory.nasa.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "survival-simulator",
+        "why": "Watch predator-prey equations play out dynamically over time in a live particle habitat."
+      },
+      {
+        "slug": "value-of-a-life",
+        "why": "See why the 10% trophic energy pyramid explains why livestock require ~77–80% of agricultural land."
+      },
+      {
+        "slug": "evolution-playground",
+        "why": "Watch how competition and resource scarcity drive traits inside a population over generations."
+      }
+    ]
+  },
+  "animal-olympics": {
+    "insights": [
+      {
+        "tag": "Surprising",
+        "hook": "In a marathon on a hot sunny day, humans can outrun horses, cheetahs, and almost every other land mammal.",
+        "why": "Most quadrupeds pant to cool down, which is mechanically coupled to their stride and struggles during long gallops. Humans evolved nearly hairless skin covered in 2–4 million eccrine sweat glands, letting us shed heat continuously *while* running.",
+        "perspective": "Annual human-vs-horse marathons (like Wales' 35-km Man versus Horse race) show trained humans beating horses outright on warm days!",
+        "matter": "Endurance thermoregulation ('persistence hunting') was one of early humanity's greatest physical superpowers alongside upright bipedal efficiency.",
+        "source": "Bramble & Lieberman, Nature (2004)",
+        "sourceUrl": "https://www.nature.com/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "The peregrine falcon (~320+ km/h dive) beats the cheetah (~93–105 km/h) easily in speed — yet in body-lengths per second, a tiny mite beats both!",
+        "why": "Small creatures cover huge multiples of their own tiny body length per second. A southern California mite (*Paratarsotomus macropalpis*) runs at ~322 body lengths per second — equivalent to a human sprinting at ~2,090 km/h!",
+        "perspective": "A cheetah covers ~16–18 body lengths per second; an Olympic sprinter like Usain Bolt covers ~5.3 body lengths per second.",
+        "matter": "Who wins the 'Animal Olympics' depends entirely on whether you judge absolute speed, endurance, or size-normalized performance.",
+        "source": "Experimental Biology / ADW",
+        "sourceUrl": "https://animaldiversity.org/"
+      },
+      {
+        "tag": "Science",
+        "hook": "A dung beetle (*Onthophagus taurus*) can pull over 1,100 times its own body weight — purely because muscle cross-sectional area scales better at millimetre size.",
+        "why": "Thanks to the square-cube law, muscle force scales as $L^2$ while weight scales as $L^3$. Shrinking down by 1,000× gives an insect a massive strength-to-weight bonus.",
+        "perspective": "Equating a beetle's pull to 'a human lifting six double-decker buses' is fun math, though biomechanically impossible at human scale.",
+        "matter": "Relative strength championships showcase geometry as much as biology.",
+        "source": "Knell & Simmons / Proceedings of the Royal Society B",
+        "sourceUrl": "https://animaldiversity.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "How fast do fish *really* swim? Earlier sailfish estimates of 110 km/h turned out to be exaggerated — high-speed cameras show bursts closer to ~36–55 km/h (still blisteringly fast underwater).",
+        "why": "Water is ~800 times denser than air, creating enormous hydrodynamic drag. Early 1940s boat-reel estimates measured line spinning out loosely rather than true swimming velocity; modern biologging tags corrected them.",
+        "perspective": "Even at ~50 km/h underwater, a swordfish or sailfish accelerates cleanly enough to outmaneuver schooling sardines using hydrodynamic bill shape.",
+        "matter": "Science updates famous record books when better sensors replace guesswork.",
+        "source": "Journal of Experimental Biology (Svendsen et al., 2016)",
+        "sourceUrl": "https://journals.biologists.com/jeb"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Fleas and froghoppers jump >100× their body height not with muscles alone — they use biological spring-loaded catapults.",
+        "why": "Tiny legs don't have enough distance to accelerate during a muscle contraction. Instead, muscles slowly bend an elastic protein pad (resilin) like a bow, then release a latch in under a millisecond!",
+        "perspective": "A human with a flea's relative jump height would clear a 50-story skyscraper — if air drag and bones didn't intervene.",
+        "matter": "Engineers study insect latch-mediated springs to build miniature jumping rescue robots.",
+        "source": "Sutton & Burrows, Journal of Experimental Biology",
+        "sourceUrl": "https://journals.biologists.com/jeb"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Arctic terns migrate ~70,000 to 90,000 km every single year from pole to pole — experiencing two summers annually and flying roughly 2.4 million km in a lifetime.",
+        "why": "By riding global wind belts and following seasonal plankton blooms across the Atlantic, a ~100-gram bird travels the equivalent of three round trips to the Moon over its 30-year life.",
+        "perspective": "No land sprinter comes close to migratory birds or wandering albatrosses in lifelong energy efficiency.",
+        "matter": "Evolution builds endurance athletes tuned to global seasons.",
+        "source": "PNAS / Egevang et al. (Arctic Tern Tracking)",
+        "sourceUrl": "https://www.pnas.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Animal Diversity Web",
+        "url": "https://animaldiversity.org/"
+      },
+      {
+        "label": "Journal of Experimental Biology",
+        "url": "https://journals.biologists.com/jeb"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "human-sized-animals",
+        "why": "Uncover the square-cube math behind why dung beetles and fleas win relative strength and jump records."
+      },
+      {
+        "slug": "animal-kingdom",
+        "why": "Browse detailed biology and evolutionary trade-offs across dozens of real species."
+      },
+      {
+        "slug": "could-you-survive",
+        "why": "Test human thermoregulation — our real Olympic edge — across six harsh biomes."
+      }
+    ]
+  },
+  "day-without-humans": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Within hours of human maintenance stopping, automated power grids trip offline — not because fuel runs out, but because supply and demand must balance every second.",
+        "why": "Electrical grids have almost no built-in storage: if factories, trains, and lights drop unevenly without human operators and automatic dispatchers adjusting turbine valves, frequency swings trigger safety shutdowns.",
+        "perspective": "Hydroelectric dams run longest automatically until intake grates clog with leaves and debris, while nuclear plants automatically SCRAM (shut down) safely within hours to days.",
+        "matter": "Modern electricity is a real-time choreography, not a passive reservoir.",
+        "source": "U.S. EIA / Grid Engineering",
+        "sourceUrl": "https://www.eia.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "City air clears dramatically in just 24–72 hours — as happened measurably during 2020 pandemic lockdowns.",
+        "why": "Short-lived pollutants like nitrogen dioxide (NO2) and vehicle soot settle or react out of urban air within days once tailpipes and smokestacks pause, while long-lived CO2 lingers for centuries.",
+        "perspective": "Satellite observations in spring 2020 recorded NO2 levels plunging 30–60% over major cities worldwide in less than two weeks.",
+        "matter": "This natural experiment proved how fast local air quality heals when fossil combustion stops.",
+        "source": "NASA Earth Observatory / NOAA",
+        "sourceUrl": "https://earthobservatory.nasa.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Domesticated animals face wildly unequal odds on day one: indoor pets and factory-farmed animals depend immediately on human doors, troughs, and water pumps.",
+        "why": "Billions of chickens, pigs, and dairy cattle live in climate-controlled barns supplied by electric water lines and delivered feed. Meanwhile, outdoor dogs, cats, horses, and goats must immediately navigate fences, traffic-free roads, and wild predators.",
+        "perspective": "Within weeks, urban foxes, raccoons, coyotes, and wild boars would explore quiet boulevards without headlights or noise.",
+        "matter": "Thinking through a human-free day highlights how deeply domesticated species depend on our stewardship.",
+        "source": "FAO / Urban Ecology Studies",
+        "sourceUrl": "https://www.fao.org/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Noise pollution drops by orders of magnitude almost overnight — transforming how birds sing and whales communicate.",
+        "why": "Anthropogenic noise from highways, planes, and container ships masks animal acoustic signals across kilometres. During quiet periods, marine bioacoustics show whales expanding calling ranges and urban songbirds shifting pitch downward.",
+        "perspective": "Shipping noise roughly doubled ocean ambient sound every decade from 1950 to 2000 along busy lanes.",
+        "matter": "Acoustic quiet is an invisible form of habitat restoration.",
+        "source": "NOAA Ocean Acoustics / Science (2020)",
+        "sourceUrl": "https://www.noaa.gov/"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "Nature's speed of return depends heavily on local climate and nearby biodiversity: tropical cities vanish under vines far faster than arid desert towns.",
+        "why": "Warm, wet climates accelerate fungal rot, plant germination, and insect breakdown, whereas dry, cold climates preserve concrete, wood, and painted signs for decades.",
+        "perspective": "Look at abandoned coastal towns or ancient Maya cities swallowed by rainforest canopy within a human lifetime versus desert ruins preserved for millennia.",
+        "matter": "A single global timeline always hides vast regional variation.",
+        "source": "NPS Ecological Succession",
+        "sourceUrl": "https://www.nps.gov/subjects/ecology/ecological-succession.htm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Earth Observatory",
+        "url": "https://earthobservatory.nasa.gov/"
+      },
+      {
+        "label": "NOAA",
+        "url": "https://www.noaa.gov/"
+      },
+      {
+        "label": "NPS Ecological Succession",
+        "url": "https://www.nps.gov/subjects/ecology/ecological-succession.htm"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "the-last-human",
+        "why": "Fast-forward beyond year one to see what happens to skyscrapers, dams, and sediment 100 to 100,000 years later."
+      },
+      {
+        "slug": "one-second-on-earth",
+        "why": "Contrast a paused planet with the immense energy, birth, and emission flows happening every second right now."
+      },
+      {
+        "slug": "value-of-a-life",
+        "why": "Explore how deeply domesticated animals and wild habitats intersect with human infrastructure."
+      }
+    ]
+  },
+  "counter-life": {
+    "insights": [
+      {
+        "tag": "Surprising",
+        "hook": "Global population is STILL growing by ~69 million/year — yet the *percentage growth rate* peaked back in the late 1960s and has been falling for nearly 60 years.",
+        "why": "The world's annual population growth rate peaked around 2.1% in 1962–1963 and has slowed to ~0.84% in 2024. Total population keeps rising for decades because of 'demographic momentum': a huge generation of young adults is currently in childbearing age.",
+        "perspective": "UN World Population Prospects 2024 projects global population (~8.2 billion today) will peak around ~10.3 billion in the mid-2080s and then gently decline.",
+        "matter": "Understanding momentum explains why falling birth rates don't immediately stop population growth.",
+        "source": "UN World Population Prospects 2024",
+        "sourceUrl": "https://population.un.org/wpp/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Every region goes through the 'demographic transition': death rates fall first (vaccines, clean water), then birth rates fall later as child survival and women's education rise.",
+        "why": "Historically, families had 5–7 children partly because half might not reach adulthood. Once childhood survival rises, urbanization spreads, and women gain schooling and healthcare access, fertility rapidly drops toward ~2 births.",
+        "perspective": "Global average fertility has already halved since 1965 — from ~5.0 children per woman down to ~2.25 today!",
+        "matter": "Two-thirds of humanity now lives in countries with below-replacement fertility (<2.1 children per woman).",
+        "source": "Our World in Data: Fertility Rate / UN WPP 2024",
+        "sourceUrl": "https://ourworldindata.org/fertility-rate"
+      },
+      {
+        "tag": "Perspective",
+        "hook": "More than half of all people alive today live inside a relatively compact circle spanning South, East, and Southeast Asia.",
+        "why": "Fertile river plains (Ganges-Brahmaputra, Yangtze, Yellow, Mekong) and monsoon agriculture supported dense civilizations for thousands of years.",
+        "perspective": "Over the coming decades, however, Sub-Saharan Africa will drive most global population growth as East Asia and Europe age and shrink.",
+        "matter": "Shifting age structures mean different parts of the world simultaneously face youth-job booms and rapid aging.",
+        "source": "UN Population Division",
+        "sourceUrl": "https://population.un.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Global population estimates are statistical reconstructions from censuses and demographic models — NOT live headcounts.",
+        "why": "National censuses typically occur once every 10 years, and birth/death registries lag by months or years in many regions. Smooth 'world population clocks' interpolate between annual UN mid-year projections.",
+        "perspective": "Even China or India's exact population at a given second has uncertainty bands of millions.",
+        "matter": "Respecting data provenance keeps estimates honest.",
+        "source": "UN Population Division Methodology",
+        "sourceUrl": "https://population.un.org/wpp/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Roughly 7,100+ living human languages are spoken today — yet over half the world speaks just ~20 major languages as a first language, and ~40% of languages are endangered.",
+        "why": "Urbanization, national schooling, and global media concentrate communication around dominant tongues, while small indigenous communities lose elders faster than youth learn traditional languages.",
+        "perspective": "Each lost language takes unique botanical knowledge, oral history, and ecological vocabulary with it.",
+        "matter": "Cultural diversity is experiencing its own quiet extinction crisis alongside biodiversity.",
+        "source": "UNESCO Atlas of Languages / Ethnologue",
+        "sourceUrl": "https://www.unesco.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UN World Population Prospects 2024",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "label": "Our World in Data: Population",
+        "url": "https://ourworldindata.org/world-population-growth"
+      },
+      {
+        "label": "World Bank Data",
+        "url": "https://data.worldbank.org/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "one-second-on-earth",
+        "why": "Convert these annual demographic curves into births, deaths, and energy flows happening every single second."
+      },
+      {
+        "slug": "birth-location",
+        "why": "Compare how living conditions, schooling, and longevity differ across countries in this 8.2-billion population."
+      },
+      {
+        "slug": "life-in-weeks",
+        "why": "Explore how rising life expectancy from 32 to 73.3 years reshaped the human timeline."
+      }
+    ]
+  },
+  "carbon-budget": {
+    "insights": [
+      {
+        "tag": "Scale",
+        "hook": "To keep a 50% chance of limiting global warming to 1.5°C, humanity's remaining carbon budget from 2025 is roughly ~130 GtCO2 — less than 4 years at today's ~41.6 GtCO2/year emission pace.",
+        "why": "Global warming scales almost linearly with *cumulative* total CO2 emitted since industrialization, because CO2 stays in the atmosphere-ocean system for centuries. Every tonne adds permanently to the atmospheric bathtub.",
+        "perspective": "For 2.0°C (50% likelihood), the remaining budget is roughly ~1,050–1,110 GtCO2 (~25 years at current rates) — giving far more room, though with noticeably higher climate risks.",
+        "matter": "A 'budget' means net emissions must eventually hit zero to stop warming, not merely slow down.",
+        "source": "Global Carbon Budget 2024 / IPCC AR6",
+        "sourceUrl": "https://globalcarbonbudget.org/"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Not all greenhouse gases behave identically: methane traps ~80× more heat per kg than CO2 over 20 years, yet breaks down in ~12 years instead of centuries.",
+        "why": "Climate scientists convert different gases (methane CH4, nitrous oxide N2O, F-gases) into 'CO2-equivalent' (CO2e) using Global Warming Potential (typically GWP100 over 100 years) so planners can compare impacts on one scale.",
+        "perspective": "Because methane vanishes quickly, cutting methane leaks from gas pipelines, landfills, and livestock acts like an emergency brake on near-term warming, while cutting CO2 determines long-term peak temperature.",
+        "matter": "Both short-lived and long-lived gases need different policies.",
+        "source": "IPCC AR6 WGI / NOAA",
+        "sourceUrl": "https://www.ipcc.ch/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "The biggest personal levers vary hugely by lifestyle: shifting to a clean electric grid, cutting frequent flights, driving less/electrifying, and reducing ruminant meat outweigh recycling plastic bottles by 10–50×.",
+        "why": "Lifecycle studies (Wynes & Nicholas; Ivanova et al.) consistently find transport, home heating/electricity, and diet dominate personal emissions, while packaging and recycling account for a tiny percentage.",
+        "perspective": "Recycling an aluminum can saves real energy, yet one long-haul flight can wipe out decades of diligent recycling.",
+        "matter": "Focusing attention on high-leverage changes prevents burnout over low-impact rituals.",
+        "source": "Our World in Data / Ivanova et al. (Environmental Research Letters)",
+        "sourceUrl": "https://ourworldindata.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Personal carbon budgets help build literacy, NOT guilt: systemic choices like building heat pumps, rail networks, and solar grids determine most emissions.",
+        "why": "An average citizen in a coal-powered city with no sidewalks has a high baseline footprint even while living modestly; an average citizen in a hydro-powered walkable city has a low one automatically.",
+        "perspective": "Between 2015 and 2024, plummeting solar and battery costs transformed clean electricity from an expensive subsidy into the cheapest new power source in most of the world.",
+        "matter": "Individual action works best as a vote, purchase signal, and cultural norm pushing structural change.",
+        "source": "IPCC AR6 WGIII / IEA",
+        "sourceUrl": "https://www.ipcc.ch/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Roughly half of all CO2 humans emit each year is currently absorbed for free by oceans and land forests — without those sinks, warming would already be twice as fast.",
+        "why": "Phytoplankton, deep ocean water mixing, and growing forests pull ~20 GtCO2/year out of the air. However, warmer oceans hold less dissolved gas and stressed forests burn more easily, threatening sink strength.",
+        "perspective": "Protecting tropical rainforests and ocean health protects our planetary buffer as well as wildlife.",
+        "matter": "Natural carbon sinks buy humanity precious time — if we don't overwhelm them.",
+        "source": "Global Carbon Budget 2024",
+        "sourceUrl": "https://globalcarbonbudget.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Global Carbon Budget 2024",
+        "url": "https://globalcarbonbudget.org/"
+      },
+      {
+        "label": "IPCC AR6",
+        "url": "https://www.ipcc.ch/"
+      },
+      {
+        "label": "Our World in Data: Emissions",
+        "url": "https://ourworldindata.org/co2-and-greenhouse-gas-emissions"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "everyone-lived-like-you",
+        "why": "Multiply your carbon budget across 8.2 billion people to see planetary consequences."
+      },
+      {
+        "slug": "what-if-earth-changed",
+        "why": "Explore what +1.5°C, +2°C, or +3°C actually triggers in ice albedo and ocean circulation."
+      },
+      {
+        "slug": "one-second-on-earth",
+        "why": "Watch today's 41.6 GtCO2/yr global budget drain at ~1,319 tonnes every single second."
+      }
+    ]
+  },
+  "probability-machine": {
+    "insights": [
+      {
+        "tag": "Surprising",
+        "hook": "In the Monty Hall problem, switching doors DOUBLES your odds of winning — from 1/3 (33.3%) to 2/3 (66.7%).",
+        "why": "When you pick Door 1, there's a 1/3 chance the prize is behind it, and a 2/3 chance it's behind one of the other two doors. When the host *knowingly* opens a goat door among those other two, he funnels all 2/3 of that remaining probability onto the single unopened door!",
+        "perspective": "Think of 100 doors: you pick 1 (1% chance), the host opens 98 empty doors, leaving just one other door shut. Would you stick with your 1-in-100 pick or switch to the 99-in-100 survivor?",
+        "matter": "Conditional probability updates when new information arrives — human intuition wrongly assumes two remaining options must be 50/50.",
+        "source": "NRICH Probability / Marilyn vos Savant Problem",
+        "sourceUrl": "https://nrich.maths.org/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "If a fair coin lands Heads 5 times in a row, the chance of Tails on flip #6 is STILL exactly 50% — coins have no memory.",
+        "why": "This is the 'gambler's fallacy': believing the Law of Large Numbers forces short streaks to 'even out' immediately. In reality, large samples dilute early streaks by adding more flips, not by compensating backward.",
+        "perspective": "After 5 Heads, 1,000 future flips will average ~500 Heads and ~500 Tails, turning 505/1005 (50.2%) close to 50% without ever needing 'extra Tails'.",
+        "matter": "Recognizing independent events protects against costly mistakes in investing, medicine, and risk assessment.",
+        "source": "Khan Academy Statistics & Probability",
+        "sourceUrl": "https://www.khanacademy.org/math/statistics-probability"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "True randomness looks clumpier than humans expect — when people fake coin flips, they almost always avoid streaks of 4 or 5 in a row.",
+        "why": "In 100 fair coin flips, the probability of seeing at least one streak of 5 identical flips in a row is actually over 80%! Our pattern-seeking brains mistake natural clumps for hidden causes ('hot hand' illusions or streaks).",
+        "perspective": "Professors famously spot faked homework coin-flip logs within seconds simply by checking whether streaks of 5+ are missing.",
+        "matter": "Understanding natural variance prevents chasing noise in sports, stock charts, or health data.",
+        "source": "NRICH / Tversky & Kahneman",
+        "sourceUrl": "https://nrich.maths.org/"
+      },
+      {
+        "tag": "Scale",
+        "hook": "With 23 random people, a shared birthday exceeds 50% — and with 70 people it hits 99.9% — because comparisons grow quadratically.",
+        "why": "There are $\\frac{n(n-1)}{2}$ pairs in a group of $n$ people. Each extra person doesn't add 1 chance — they bring $n-1$ brand-new pairings with everyone already in the room.",
+        "perspective": "At 23 people there are 253 pairs; each pair avoids matching with probability 364/365, and $(364/365)^{253} \\approx 0.4995$, leaving 50.05% chance of a match!",
+        "matter": "Pairwise explosions power cybersecurity collision attacks and explain why 'rare' coincidences pop up reliably in networks.",
+        "source": "NRICH Birthday Paradox",
+        "sourceUrl": "https://nrich.maths.org/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Expected value explains why a 1-in-100 chance of losing $1,000 is mathematically equivalent to an average cost of $10 — yet human psychology treats certainty and risk very differently.",
+        "why": "Expected value multiplies each outcome by its probability: $\\sum p_i x_i$. Insurance works because people gladly pay slightly above expected loss to eliminate catastrophic ruin.",
+        "perspective": "Similarly, rare medical side effects (1 in 100,000) feel scarier than common background risks (1 in 1,000) when probabilities aren't compared side by side.",
+        "matter": "Thinking in expected values and base rates sharpens everyday medical, financial, and safety choices.",
+        "source": "Khan Academy / Decision Theory",
+        "sourceUrl": "https://www.khanacademy.org/math/statistics-probability"
+      },
+      {
+        "tag": "Science",
+        "hook": "Even a rock-solid 1% test error creates mostly false alarms when testing for a rare condition ('base-rate fallacy').",
+        "why": "Suppose 1 in 1,000 people has a condition, and a test is 99% accurate (1% false positive rate). Test 1,000 people: you catch the 1 true case, AND get ~10 false positives — so over 90% of positive results are false alarms!",
+        "perspective": "That is why doctors confirm rare screening positives with a second independent test before alarming patients.",
+        "matter": "Bayes' theorem is one of the highest-value thinking tools in all of science.",
+        "source": "Bayes' Theorem / Medical Screening Statistics",
+        "sourceUrl": "https://www.khanacademy.org/math/statistics-probability"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NRICH Probability",
+        "url": "https://nrich.maths.org/"
+      },
+      {
+        "label": "Khan Academy Statistics & Probability",
+        "url": "https://www.khanacademy.org/math/statistics-probability"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "how-rare-are-you",
+        "why": "See why multiplying trait probabilities breaks down when traits aren't independent — and meet the Birthday Paradox in real life."
+      },
+      {
+        "slug": "guess-the-number",
+        "why": "Test your numerical intuition under uncertainty across real scientific measurements."
+      },
+      {
+        "slug": "infinite-playground",
+        "why": "Watch independent random sums converge smoothly into Gaussian bell curves."
+      }
+    ]
+  },
+  "evolution-playground": {
+    "insights": [
+      {
+        "tag": "Misconception",
+        "hook": "Natural selection has NO goal, foresight, or direction toward 'perfection' — traits that are lifesavers today can become fatal traps tomorrow.",
+        "why": "Mutations occur randomly with respect to need; selection simply filters which existing variations survive and leave more offspring in *today's* environment. When climate, predators, or food change, the filter flips.",
+        "perspective": "During Britain's Industrial Revolution, soot darkened tree trunks and dark-winged peppered moths surged from rare (~2%) to ~95% in cities — then swung right back to light wings after clean-air laws washed trees clean!",
+        "matter": "Evolution is ongoing environmental accounting, not a ladder climbing toward complexity.",
+        "source": "Smithsonian Evolution / Kettlewell & Majerus Moth Studies",
+        "sourceUrl": "https://humanorigins.si.edu/education"
+      },
+      {
+        "tag": "Mechanism",
+        "hook": "Small populations can evolve purely by dumb luck ('genetic drift') — even losing helpful traits if a few individuals happen not to breed.",
+        "why": "In a population of 10,000, random accidents average out; in a tiny isolated population of 15, one storm or sterile winter can erase an allele forever regardless of how useful it was.",
+        "perspective": "Genetic drift is why tiny island populations and endangered species like cheetahs or Amur leopards lose variation rapidly.",
+        "matter": "Selection and drift work simultaneously — drift dominates small groups, selection dominates large ones.",
+        "source": "Nature Education: Genetic Drift",
+        "sourceUrl": "https://www.nature.com/scitable/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Most mutations are neutral or slightly harmful, not superpowers — yet without mutation, evolution stops cold because selection has nothing new to sort.",
+        "why": "Copying billions of DNA letters inevitably introduces occasional typos (~50–70 new single-letter mutations per human baby). Most sit in non-coding regions or make no difference; a rare few alter survival.",
+        "perspective": "Standing genetic diversity already inside a population usually drives fast adaptation long before a brand-new mutation appears.",
+        "matter": "Maintaining diverse wild populations keeps evolutionary resilience alive for future climate shifts.",
+        "source": "NHGRI / Nature Education",
+        "sourceUrl": "https://www.genome.gov/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Evolution isn't just ancient fossils — we watch it happen in real time whenever bacteria evolve antibiotic resistance or weeds resist herbicides.",
+        "why": "When an antibiotic kills 99.99% of bacteria in a wound, any rare mutant carrying a resistance pump suddenly inherits all food and space, multiplying into a resistant strain within days.",
+        "perspective": "That is why finishing prescribed antibiotic courses and curbing routine agricultural antibiotic overuse is an urgent global health priority.",
+        "matter": "Evolutionary medicine treats infections as moving targets, not static enemies.",
+        "source": "WHO Antimicrobial Resistance",
+        "sourceUrl": "https://www.who.int/"
+      },
+      {
+        "tag": "Science",
+        "hook": "When one population splits across two isolated habitats (like mountain valleys or islands), different selection pressures and drift can turn one species into two.",
+        "why": "Over thousands of generations, populations accumulate incompatible genes, mating calls, or breeding seasons until they can no longer interbreed — allopatric speciation.",
+        "perspective": "Darwin's Galápagos finches diversified into ~18 distinct species from one mainland ancestor, each beak tuned to seeds, cactus, or insects.",
+        "matter": "All ~8.7 million estimated eukaryotic species on Earth trace back along branching speciation events to a single shared ancestor ~4 billion years ago.",
+        "source": "Smithsonian / Grant & Grant (Galápagos Finches)",
+        "sourceUrl": "https://www.nature.com/scitable/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian Human Origins & Evolution",
+        "url": "https://humanorigins.si.edu/education"
+      },
+      {
+        "label": "Nature Education Scitable",
+        "url": "https://www.nature.com/scitable/"
+      },
+      {
+        "label": "WHO Antimicrobial Resistance",
+        "url": "https://www.who.int/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "history-of-everything",
+        "why": "See what 3.7 billion years of this branching mechanism built — from early microbes to dinosaurs and humans."
+      },
+      {
+        "slug": "survival-simulator",
+        "why": "Observe how ecological predation pressures act as the real-world filter driving trait change."
+      },
+      {
+        "slug": "endangered-species",
+        "why": "Discover why tiny bottlenecks expose endangered wildlife to harmful genetic drift."
+      }
+    ]
+  },
+  "could-survive": {
+    "insights": [
+      {
+        "tag": "Mechanism",
+        "hook": "Your body loses water even while resting in freezing Arctic air — because cold dry air requires your lungs to humidify every breath to 100% moisture.",
+        "why": "In deserts, evaporative sweating drains water fast (over 1 litre/hour under intense sun). In freezing mountains and the Arctic, cold air holds almost zero moisture, so exhaling visible clouds steals water silently while muted thirst cues mask dehydration.",
+        "perspective": "Humans can survive weeks without food, roughly ~3 days without water under mild conditions — and under 24 hours in extreme desert heat without shade.",
+        "matter": "Thermoregulation and hydration are coupled: shelter reduces both water loss in deserts and heat loss in blizzards.",
+        "source": "NOAA / Wilderness Medical Physiology",
+        "sourceUrl": "https://www.noaa.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Hypothermia can strike even at 15°C if wind and wet clothes strip heat away — water conducts heat away from skin ~25× faster than dry air.",
+        "why": "Still air trapped inside clothing fibers insulates well. Once rain or sweat wets cotton fabric, water replaces air pockets and conducts body warmth straight out; wind then strips the warm boundary layer away ('wind chill').",
+        "perspective": "That is why temperate mountain storms cause more real-world hypothermia incidents than crisp, dry calm winter days.",
+        "matter": "Understanding heat transfer (conduction, convection, evaporation, radiation) turns weather awareness into life-saving intuition.",
+        "source": "NOAA National Weather Service Wind Chill",
+        "sourceUrl": "https://www.weather.gov/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "Being surrounded by ocean on an island or standing in pouring rainforest rain still leaves clean drinking water the #1 urgent bottleneck.",
+        "why": "Seawater (~3.5% salt) forces kidneys to burn *more* fresh water flushing out excess salt than you gain — accelerating fatal dehydration. Warm rainforest streams carry bacteria and parasites that trigger severe diarrheal fluid loss if unpurified.",
+        "perspective": "Emergency survival rules prioritize shelter/temperature and safe fresh water days before food.",
+        "matter": "Note: This interactive game models simplified physiological trade-offs for science education — never real-world wilderness training.",
+        "source": "NOAA / CDC Water Safety",
+        "sourceUrl": "https://www.noaa.gov/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Above ~2,500–3,000 metres on high mountains, the percentage of oxygen in air is still 21% — yet each breath delivers far fewer oxygen molecules.",
+        "why": "Lower atmospheric pressure means air molecules are spaced farther apart. At 5,500 m, air pressure is roughly half sea level, cutting available oxygen per breath in half and forcing faster breathing (which also loses water).",
+        "perspective": "Over days, kidneys adjust blood pH and bone marrow produces extra red blood cells to adapt — one reason endurance athletes train at altitude.",
+        "matter": "Atmospheric pressure gradients explain why mountain survival demands slower pacing and extra hydration.",
+        "source": "NASA / High-Altitude Physiology",
+        "sourceUrl": "https://science.nasa.gov/earth/"
+      },
+      {
+        "tag": "Real World",
+        "hook": "Across every biome, animals solve these same energy, water, and temperature equations through body shape and behavior.",
+        "why": "Kangaroo rats extract metabolic water directly from dry seeds and never drink; Arctic foxes tuck bushy tails over noses and curl into low-surface-area spheres; desert camels let core temperature swing ~6°C rather than sweating away scarce water.",
+        "perspective": "Humans lack thick fur or camel kidneys — we survive across all six biomes through clothing, fire, shelter, and cooperation.",
+        "matter": "Culture and engineering are humanity's biological adaptation.",
+        "source": "Animal Diversity Web / Physiology",
+        "sourceUrl": "https://animaldiversity.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA Weather & Climate",
+        "url": "https://www.noaa.gov/"
+      },
+      {
+        "label": "NASA Earth Science",
+        "url": "https://science.nasa.gov/earth/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "animal-olympics",
+        "why": "Explore how human sweating makes us elite warm-weather endurance runners compared to furry mammals."
+      },
+      {
+        "slug": "human-sized-animals",
+        "why": "See why surface-area-to-volume physics makes Arctic mammals large and compact while desert mammals grow long ears."
+      },
+      {
+        "slug": "you-are-made-of",
+        "why": "Look inside the ~60% water and ATP energy systems keeping your body at 37°C."
+      }
+    ]
+  },
+  "earth-mysteries": {
+    "insights": [
+      {
+        "tag": "Frontier",
+        "hook": "Everything made of ordinary atoms — stars, planets, trees, oceans, and you — accounts for only ~5% of the universe's total energy-mass budget.",
+        "why": "Planck satellite measurements of the cosmic microwave background, galaxy rotation curves, and supernovae show ~27% is invisible 'dark matter' (holding galaxies together) and ~68% is 'dark energy' (accelerating cosmic expansion).",
+        "perspective": "We can weigh dark matter precisely via gravitational lensing — bending light from distant galaxies like a cosmic magnifying glass — even though no telescope or underground detector has caught a dark matter particle yet.",
+        "matter": "Modern cosmology has measured the universe with extraordinary precision while revealing that 95% of its ingredients remain unknown physics.",
+        "source": "ESA Planck / NASA Universe",
+        "sourceUrl": "https://science.nasa.gov/universe/"
+      },
+      {
+        "tag": "Science",
+        "hook": "Earth's deep ocean floor — covering ~65% of the planet's surface — is mapped at lower resolution than the surface of Mars or the Moon.",
+        "why": "Radio radar cannot penetrate kilometres of salty seawater, so mapping the abyss requires slow ship-mounted sonar or autonomous underwater submersibles enduring crushing pressures (>1,000 atmospheres in trenches).",
+        "perspective": "Just in 1977, explorers discovered entire thriving ecosystems around deep hydrothermal vents powered not by sunlight, but by chemical reactions ('chemosynthesis') on mineral chimneys!",
+        "matter": "Every major deep-sea expedition still discovers dozens of previously unknown species.",
+        "source": "NOAA Ocean Exploration",
+        "sourceUrl": "https://oceanexplorer.noaa.gov/"
+      },
+      {
+        "tag": "Frontier",
+        "hook": "We know Earth's life began astonishingly early (by ~3.7–4.1 billion years ago) — yet how non-living chemistry crossed into self-replicating cells remains open.",
+        "why": "Experiments show amino acids, sugars, and RNA building blocks form naturally in space dust, lightning sparks, and mineral-rich hydrothermal vents. What remains unsolved is how those pieces assembled into error-correcting heredity, metabolism, and cell membranes simultaneously.",
+        "perspective": "Leading hypotheses compete between 'RNA World' first, metabolism-first at alkaline ocean vents, and wet-dry tidal pools concentrating chemicals.",
+        "matter": "Solving abiogenesis will tell us whether life is a cosmic inevitability on wet rocky planets or a rare fluke.",
+        "source": "NASA Astrobiology",
+        "sourceUrl": "https://astrobiology.nasa.gov/"
+      },
+      {
+        "tag": "Frontier",
+        "hook": "Neuroscience can map which brain networks light up when you see red or feel pain — yet cannot explain *why* electrical firing produces subjective inner experience.",
+        "why": "Philosopher David Chalmers named this the 'hard problem of consciousness': physical measurements describe behavior, memory, and attention ('easy problems'), while first-person felt awareness remains elusive.",
+        "perspective": "Competing scientific frameworks — Global Workspace Theory, Integrated Information Theory, Predictive Processing — are actively tested using brain imaging, anesthesia studies, and split-brain patients.",
+        "matter": "Understanding consciousness touches medicine (coma care), ethics (animal sentience), and artificial intelligence.",
+        "source": "NIH BRAIN Initiative / Nature Neuroscience",
+        "sourceUrl": "https://braininitiative.nih.gov/"
+      },
+      {
+        "tag": "Surprising",
+        "hook": "Why did complex eukaryotic cells (with nuclei and mitochondria) take ~2 billion years to evolve ONCE, and then rapidly diversify into plants, fungi, and animals?",
+        "why": "Every complex organism on Earth descends from one singular ancient merger: an archaeal host cell engulfed a bacterium that became our energy-producing mitochondria (~1.8–2 billion years ago).",
+        "perspective": "Without that rare endosymbiotic partnership unlocking vast energy per gene, Earth might have stayed exclusively single-celled bacteria forever.",
+        "matter": "It raises a profound astrobiological question: maybe simple microbes are common in the cosmos, while complex cells are the true bottleneck.",
+        "source": "Lane & Martin, Nature (2010) / Smithsonian",
+        "sourceUrl": "https://www.nature.com/"
+      },
+      {
+        "tag": "Misconception",
+        "hook": "A scientific mystery is NOT 'scientists know nothing' — it is a precisely framed frontier backed by rigorous evidence and testable hypotheses.",
+        "why": "In dark matter, astronomers know *where* it sits, *how much* mass it has, and *how fast* it clumps; only its particle identity is missing. Calling mysteries 'total blanks' obscures centuries of hard-won narrowing.",
+        "perspective": "Even in 1900, radioactivity, DNA, plate tectonics, and cosmic expansion were total mysteries — each cracked by patiently separating knowns from unknowns.",
+        "matter": "Knowing clearly where knowledge stops is the starting line of every future discovery.",
+        "source": "NASA Science / Royal Society",
+        "sourceUrl": "https://science.nasa.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science & Astrobiology",
+        "url": "https://science.nasa.gov/"
+      },
+      {
+        "label": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/"
+      },
+      {
+        "label": "NIH BRAIN Initiative",
+        "url": "https://braininitiative.nih.gov/"
+      }
+    ],
+    "connections": [
+      {
+        "slug": "earth-in-perspective",
+        "why": "See the visible 5% cosmos across 93 billion light-years that dark matter and dark energy silently sculpt."
+      },
+      {
+        "slug": "history-of-everything",
+        "why": "Visit the ~3.7–4.0 billion-year window where chemistry became the first living cells."
+      },
+      {
+        "slug": "you-are-made-of",
+        "why": "Explore the 86 billion neurons and 100 trillion synapses inside your skull generating conscious awareness right now."
+      }
+    ]
+  }
+}
